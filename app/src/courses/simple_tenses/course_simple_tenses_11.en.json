@@ -1,0 +1,355 @@
+{
+  "name": "Continuous и числа",
+  "verbs": [],
+  "tasks": [
+    {
+      "id": "present",
+      "name": "Present continuous",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Действие прямо сейчас",
+          "paragraphs": [
+            "Present continuous = am/is/are + глагол с -ing: I am reading now.",
+            "Действие происходит в момент речи или вокруг него."
+          ],
+          "examples": [
+            "She is cooking dinner — Она готовит ужин.",
+            "They are playing outside — Они играют на улице."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я читаю сейчас.",
+          "answer": [
+            "I",
+            "am",
+            "reading",
+            "now."
+          ],
+          "bank": [
+            "am",
+            "reading",
+            "now.",
+            "read",
+            "reads",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она готовит ужин.",
+          "answer": [
+            "She",
+            "is",
+            "cooking",
+            "dinner."
+          ],
+          "bank": [
+            "is",
+            "cooking",
+            "dinner.",
+            "cooks",
+            "cook",
+            "She"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negative-question",
+      "name": "Отрицание и вопрос",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Not и порядок слов",
+          "paragraphs": [
+            "Отрицание: am/is/are + not + -ing. Вопрос: am/is/are перед подлежащим.",
+            "Короткий ответ: Yes, I am. / No, he isn’t."
+          ],
+          "examples": [
+            "He is not sleeping — Он не спит.",
+            "Are you working? — Ты работаешь?"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Он не спит.",
+          "answer": [
+            "He",
+            "is",
+            "not",
+            "sleeping."
+          ],
+          "bank": [
+            "is",
+            "not",
+            "sleeping.",
+            "doesn’t",
+            "He"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Ты работаешь?",
+          "answer": [
+            "Are",
+            "you",
+            "working?"
+          ],
+          "bank": [
+            "you",
+            "working?",
+            "Do",
+            "is",
+            "Are"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "past",
+      "name": "Past continuous",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Действие в прошлом",
+          "paragraphs": [
+            "Past continuous = was/were + -ing. Он показывает процесс в определённый момент прошлого.",
+            "Часто используется с when: I was reading when he came."
+          ],
+          "examples": [
+            "I was reading at eight o’clock — Я читал в восемь часов.",
+            "They were playing when I came — Они играли, когда я пришёл."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я читал в восемь часов.",
+          "answer": [
+            "I",
+            "was",
+            "reading",
+            "at",
+            "eight",
+            "o’clock."
+          ],
+          "bank": [
+            "was",
+            "reading",
+            "at",
+            "eight",
+            "o’clock.",
+            "were",
+            "am",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Они играли, когда я пришёл.",
+          "answer": [
+            "They",
+            "were",
+            "playing",
+            "when",
+            "I",
+            "came."
+          ],
+          "bank": [
+            "were",
+            "playing",
+            "when",
+            "I",
+            "came.",
+            "was",
+            "come",
+            "They"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "name": "Числа и даты",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Количественные и порядковые",
+          "paragraphs": [
+            "Количественные числа отвечают на вопрос «сколько»: one, two, three. Порядковые — «который»: first, second, third.",
+            "Дата: the third of May. Возраст: twenty-one years old."
+          ],
+          "examples": [
+            "Today is the third of May — Сегодня третье мая.",
+            "I am twenty-one years old — Мне двадцать один год."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Сегодня третье мая.",
+          "answer": [
+            "Today",
+            "is",
+            "the",
+            "third",
+            "of",
+            "May."
+          ],
+          "bank": [
+            "is",
+            "the",
+            "third",
+            "of",
+            "May.",
+            "three",
+            "Today"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мне двадцать один год.",
+          "answer": [
+            "I",
+            "am",
+            "twenty-one",
+            "years",
+            "old."
+          ],
+          "bank": [
+            "am",
+            "twenty-one",
+            "years",
+            "old.",
+            "twenty",
+            "first",
+            "I"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Практика continuous и чисел",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Проверяем формы",
+          "paragraphs": [
+            "Для действия сейчас — am/is/are + -ing, для прошлого процесса — was/were + -ing."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мы сейчас учимся.",
+          "answer": [
+            "We",
+            "are",
+            "studying",
+            "now."
+          ],
+          "bank": [
+            "are",
+            "studying",
+            "now.",
+            "study",
+            "studies",
+            "We"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она не спала.",
+          "answer": [
+            "She",
+            "was",
+            "not",
+            "sleeping."
+          ],
+          "bank": [
+            "was",
+            "not",
+            "sleeping.",
+            "were",
+            "is",
+            "She"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Ты идёшь?",
+          "answer": [
+            "Are",
+            "you",
+            "going?"
+          ],
+          "bank": [
+            "you",
+            "going?",
+            "Do",
+            "is",
+            "Are"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Сегодня двадцать пятое декабря.",
+          "answer": [
+            "Today",
+            "is",
+            "the",
+            "twenty-fifth",
+            "of",
+            "December."
+          ],
+          "bank": [
+            "is",
+            "the",
+            "twenty-fifth",
+            "of",
+            "December.",
+            "twenty",
+            "five",
+            "Today"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Они были дома.",
+          "answer": [
+            "They",
+            "were",
+            "at",
+            "home."
+          ],
+          "bank": [
+            "were",
+            "at",
+            "home.",
+            "was",
+            "are",
+            "They"
+          ]
+        }
+      ]
+    }
+  ]
+}

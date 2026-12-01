@@ -257,7 +257,7 @@ export async function ensureReadyCourse(courseId: string): Promise<void> {
       baseline,
       content: built,
       deferredLessons: new Set(
-        course.source?.kind === 'poliglot' ? built.lessons.map((lesson) => lesson.id) : []
+        course.source?.kind === 'structured' ? built.lessons.map((lesson) => lesson.id) : []
       ),
     }
     restoreContent(entry, state)

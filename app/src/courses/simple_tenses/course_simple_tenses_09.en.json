@@ -1,0 +1,377 @@
+{
+  "name": "Количество: some, any, much, many",
+  "verbs": [],
+  "tasks": [
+    {
+      "id": "some-any",
+      "name": "some и any",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Немного и сколько-нибудь",
+          "paragraphs": [
+            "Some — в утверждениях, any — в вопросах и отрицаниях: I have some bread. I don’t have any milk.",
+            "Some также подходит для вежливого предложения: Would you like some tea?"
+          ],
+          "examples": [
+            "I have some bread — У меня есть немного хлеба.",
+            "We don’t have any milk — У нас нет молока."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "У меня есть немного хлеба.",
+          "answer": [
+            "I",
+            "have",
+            "some",
+            "bread."
+          ],
+          "bank": [
+            "have",
+            "some",
+            "bread.",
+            "any",
+            "many",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "У нас нет молока.",
+          "answer": [
+            "We",
+            "don’t",
+            "have",
+            "any",
+            "milk."
+          ],
+          "bank": [
+            "don’t",
+            "have",
+            "any",
+            "milk.",
+            "some",
+            "much",
+            "We"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "much-many",
+      "name": "much и many",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Много чего",
+          "paragraphs": [
+            "Many — с исчисляемыми существительными: many books. Much — с неисчисляемыми: much water.",
+            "Little — мало с неисчисляемыми, few — мало с исчисляемыми."
+          ],
+          "examples": [
+            "She has many books — У неё много книг.",
+            "There is little water in the cup — В чашке мало воды."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "У неё много книг.",
+          "answer": [
+            "She",
+            "has",
+            "many",
+            "books."
+          ],
+          "bank": [
+            "has",
+            "many",
+            "books.",
+            "much",
+            "a lot",
+            "She"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "В чашке мало воды.",
+          "answer": [
+            "There",
+            "is",
+            "little",
+            "water",
+            "in",
+            "the",
+            "cup."
+          ],
+          "bank": [
+            "is",
+            "little",
+            "water",
+            "in",
+            "the",
+            "cup.",
+            "few",
+            "many",
+            "There"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lot-few-little",
+      "name": "a lot of, a few, a little",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Сколько именно",
+          "paragraphs": [
+            "A lot of подходит для больших количеств в любом типе предложений: a lot of friends.",
+            "A few — несколько исчисляемых, a little — немного неисчисляемого."
+          ],
+          "examples": [
+            "We have a lot of friends — У нас много друзей.",
+            "There are a few apples on the table — На столе несколько яблок."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "У нас много друзей.",
+          "answer": [
+            "We",
+            "have",
+            "a",
+            "lot",
+            "of",
+            "friends."
+          ],
+          "bank": [
+            "have",
+            "a",
+            "lot",
+            "of",
+            "friends.",
+            "much",
+            "a few",
+            "We"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "На столе несколько яблок.",
+          "answer": [
+            "There",
+            "are",
+            "a",
+            "few",
+            "apples",
+            "on",
+            "the",
+            "table."
+          ],
+          "bank": [
+            "are",
+            "a",
+            "few",
+            "apples",
+            "on",
+            "the",
+            "table.",
+            "a little",
+            "much",
+            "There"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-much-many",
+      "name": "How much и how many",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Спрашиваем о количестве",
+          "paragraphs": [
+            "How many — для исчисляемых: How many books? How much — для неисчисляемых: How much water?",
+            "После вопроса о количестве часто идёт do you have или is there."
+          ],
+          "examples": [
+            "How much money do you have? — Сколько у тебя денег?",
+            "How many books do you have? — Сколько у тебя книг?"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Сколько у тебя денег?",
+          "answer": [
+            "How",
+            "much",
+            "money",
+            "do",
+            "you",
+            "have?"
+          ],
+          "bank": [
+            "much",
+            "money",
+            "do",
+            "you",
+            "have?",
+            "many",
+            "How"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Сколько у тебя книг?",
+          "answer": [
+            "How",
+            "many",
+            "books",
+            "do",
+            "you",
+            "have?"
+          ],
+          "bank": [
+            "many",
+            "books",
+            "do",
+            "you",
+            "have?",
+            "much",
+            "How"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Практика количества",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Проверяем количество",
+          "paragraphs": [
+            "Считаемый предмет — many/few, несчитаемый — much/little."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "У меня есть немного времени.",
+          "answer": [
+            "I",
+            "have",
+            "a",
+            "little",
+            "time."
+          ],
+          "bank": [
+            "have",
+            "a",
+            "little",
+            "time.",
+            "a few",
+            "many",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "В комнате много людей.",
+          "answer": [
+            "There",
+            "are",
+            "many",
+            "people",
+            "in",
+            "the",
+            "room."
+          ],
+          "bank": [
+            "are",
+            "many",
+            "people",
+            "in",
+            "the",
+            "room.",
+            "much",
+            "a little",
+            "There"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "У него нет друзей.",
+          "answer": [
+            "He",
+            "doesn’t",
+            "have",
+            "any",
+            "friends."
+          ],
+          "bank": [
+            "doesn’t",
+            "have",
+            "any",
+            "friends.",
+            "some",
+            "much",
+            "He"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Сколько воды?",
+          "answer": [
+            "How",
+            "much",
+            "water?"
+          ],
+          "bank": [
+            "much",
+            "water?",
+            "many",
+            "few",
+            "How"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "У нас мало яблок.",
+          "answer": [
+            "We",
+            "have",
+            "few",
+            "apples."
+          ],
+          "bank": [
+            "have",
+            "few",
+            "apples.",
+            "little",
+            "much",
+            "We"
+          ]
+        }
+      ]
+    }
+  ]
+}

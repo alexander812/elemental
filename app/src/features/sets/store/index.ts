@@ -10,7 +10,7 @@ import {
   removeTemporarySet,
   subscribeTemporarySets,
 } from '../../../transport/temporary-sets'
-import type { PoliglotVocabularyPage } from '../../../courses/poliglot/lesson-one'
+import type { StructuredVocabularyPage } from '../../../lib/structured'
 import { importBackupFx } from '../../backup/store'
 import { loadCoursesFx } from '../../course-search/store'
 import { ensureReadyCourseFx, ensureReadyLessonFx } from '../../courses/store'
@@ -21,7 +21,7 @@ export const fetchSetsFx = createEffect(() => setsApi.fetchSets())
 export const savePhraseTaskProgressFx = createEffect(setsApi.savePhraseTaskProgress)
 export const restartPhraseTaskFx = createEffect(setsApi.restartPhraseTask)
 export const createTemporaryVocabularySetFx = createEffect(
-  ({ parentSetId, page }: { parentSetId: string; page: PoliglotVocabularyPage }) =>
+  ({ parentSetId, page }: { parentSetId: string; page: StructuredVocabularyPage }) =>
     createTemporaryVocabularySet(parentSetId, page)
 )
 export const removeTemporarySetFx = createEffect(removeTemporarySet)

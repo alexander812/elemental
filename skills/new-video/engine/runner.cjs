@@ -690,10 +690,6 @@ async function runStep(page, step) {
       'app.task-onboarding',
       envelope(scenario.seed['task-onboarding'] ?? { completed: true }),
     ],
-    [
-      'app.poliglot-onboarding',
-      envelope(scenario.seed['poliglot-onboarding'] ?? { completed: true }),
-    ],
   ]);
 
   const page = await context.newPage();

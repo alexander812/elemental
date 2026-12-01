@@ -1,0 +1,1028 @@
+{
+  "name": "Simple Tenses: words",
+  "description": "Words and expressions from the Simple Tenses course.",
+  "lang": "en",
+  "userLang": "ru",
+  "lessons": [
+    {
+      "name": "Настоящее: что происходит всегда",
+      "tasks": [
+        {
+          "name": "Привычки и факты",
+          "text": "Words for the task “Привычки и факты”.",
+          "words": [
+            "read",
+            "cook",
+            "play",
+            "evening",
+            "Sunday",
+            "outside",
+            "habit",
+            "fact",
+            "book",
+            "family"
+          ]
+        },
+        {
+          "name": "Он, она, оно: добавляем -s",
+          "text": "Words for the task “Он, она, оно: добавляем -s”.",
+          "words": [
+            "read",
+            "cook",
+            "teach",
+            "clean",
+            "drive",
+            "watch",
+            "study",
+            "walk",
+            "dinner",
+            "car"
+          ]
+        },
+        {
+          "name": "Скажем «нет»",
+          "text": "Words for the task “Скажем «нет»”.",
+          "words": [
+            "watch",
+            "work",
+            "drive",
+            "television",
+            "morning",
+            "Saturday",
+            "never",
+            "often",
+            "week",
+            "early"
+          ]
+        },
+        {
+          "name": "Спросим о привычках",
+          "text": "Words for the task “Спросим о привычках”.",
+          "words": [
+            "play",
+            "speak",
+            "tennis",
+            "French",
+            "question",
+            "answer",
+            "yes",
+            "no",
+            "match",
+            "language"
+          ]
+        },
+        {
+          "name": "Проверяем все формы",
+          "text": "Words for the task “Проверяем все формы”.",
+          "words": [
+            "read",
+            "cook",
+            "teach",
+            "clean",
+            "drive",
+            "watch",
+            "study",
+            "walk",
+            "house",
+            "school"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Прошлое: что уже случилось",
+      "tasks": [
+        {
+          "name": "Правильные глаголы: -ed",
+          "text": "Words for the task “Правильные глаголы: -ed”.",
+          "words": [
+            "visit",
+            "finish",
+            "start",
+            "call",
+            "wait",
+            "travel",
+            "yesterday",
+            "aunt",
+            "letter",
+            "game"
+          ]
+        },
+        {
+          "name": "Неправильные глаголы",
+          "text": "Words for the task “Неправильные глаголы”.",
+          "words": [
+            "buy",
+            "meet",
+            "leave",
+            "bread",
+            "friends",
+            "train",
+            "early",
+            "late",
+            "money",
+            "city"
+          ]
+        },
+        {
+          "name": "Отрицание с didn’t",
+          "text": "Words for the task “Отрицание с didn’t”.",
+          "words": [
+            "call",
+            "wait",
+            "work",
+            "long",
+            "yesterday",
+            "again",
+            "never",
+            "really",
+            "phone",
+            "evening"
+          ]
+        },
+        {
+          "name": "Вопрос с did",
+          "text": "Words for the task “Вопрос с did”.",
+          "words": [
+            "buy",
+            "start",
+            "lesson",
+            "bread",
+            "time",
+            "question",
+            "morning",
+            "evening",
+            "book",
+            "table"
+          ]
+        },
+        {
+          "name": "Проверяем все формы",
+          "text": "Words for the task “Проверяем все формы”.",
+          "words": [
+            "visit",
+            "finish",
+            "start",
+            "call",
+            "wait",
+            "travel",
+            "buy",
+            "meet",
+            "evening",
+            "morning"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Будущее: планы и обещания",
+      "tasks": [
+        {
+          "name": "Will: решение и обещание",
+          "text": "Words for the task “Will: решение и обещание”.",
+          "words": [
+            "call",
+            "help",
+            "come",
+            "tomorrow",
+            "promise",
+            "plan",
+            "soon",
+            "later",
+            "future",
+            "book"
+          ]
+        },
+        {
+          "name": "Отрицание с won’t",
+          "text": "Words for the task “Отрицание с won’t”.",
+          "words": [
+            "forget",
+            "be",
+            "late",
+            "worry",
+            "tomorrow",
+            "again",
+            "never",
+            "really",
+            "book",
+            "table"
+          ]
+        },
+        {
+          "name": "Вопрос с will",
+          "text": "Words for the task “Вопрос с will”.",
+          "words": [
+            "come",
+            "travel",
+            "call",
+            "help",
+            "summer",
+            "tomorrow",
+            "question",
+            "answer",
+            "book",
+            "table"
+          ]
+        },
+        {
+          "name": "Будущее и время",
+          "text": "Words for the task “Будущее и время”.",
+          "words": [
+            "tomorrow",
+            "soon",
+            "week",
+            "month",
+            "meet",
+            "return",
+            "write",
+            "plan",
+            "answer",
+            "name"
+          ]
+        },
+        {
+          "name": "Проверяем все формы",
+          "text": "Words for the task “Проверяем все формы”.",
+          "words": [
+            "plan",
+            "try",
+            "learn",
+            "join",
+            "bring",
+            "send",
+            "choose",
+            "build",
+            "future",
+            "book"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Три времени вместе",
+      "tasks": [
+        {
+          "name": "Как выбрать время",
+          "text": "Words for the task “Как выбрать время”.",
+          "words": [
+            "usually",
+            "yesterday",
+            "tomorrow",
+            "walk",
+            "need",
+            "want",
+            "ask",
+            "answer",
+            "always",
+            "sometimes"
+          ]
+        },
+        {
+          "name": "Вопросы в трёх временах",
+          "text": "Words for the task “Вопросы в трёх временах”.",
+          "words": [
+            "need",
+            "want",
+            "ask",
+            "answer",
+            "help",
+            "question",
+            "time",
+            "tense",
+            "word",
+            "sentence"
+          ]
+        },
+        {
+          "name": "Отрицания в трёх временах",
+          "text": "Words for the task “Отрицания в трёх временах”.",
+          "words": [
+            "forget",
+            "remember",
+            "ask",
+            "answer",
+            "help",
+            "name",
+            "never",
+            "again",
+            "story",
+            "friend"
+          ]
+        },
+        {
+          "name": "Короткие ответы",
+          "text": "Words for the task “Короткие ответы”.",
+          "words": [
+            "help",
+            "ask",
+            "answer",
+            "yes",
+            "no",
+            "will",
+            "did",
+            "do",
+            "later",
+            "year"
+          ]
+        },
+        {
+          "name": "Итоговая матрица",
+          "text": "Words for the task “Итоговая матрица”.",
+          "words": [
+            "need",
+            "want",
+            "ask",
+            "answer",
+            "remember",
+            "forget",
+            "decide",
+            "change",
+            "tense",
+            "practice"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Местоимения и принадлежность",
+      "tasks": [
+        {
+          "name": "Кто действует",
+          "text": "Слова к заданию «Кто действует».",
+          "words": [
+            "I",
+            "you",
+            "he",
+            "she",
+            "it",
+            "we",
+            "they",
+            "read",
+            "work",
+            "live"
+          ]
+        },
+        {
+          "name": "Кого и кому",
+          "text": "Слова к заданию «Кого и кому».",
+          "words": [
+            "me",
+            "you",
+            "him",
+            "her",
+            "it",
+            "us",
+            "them",
+            "help",
+            "see",
+            "know"
+          ]
+        },
+        {
+          "name": "Чей предмет",
+          "text": "Слова к заданию «Чей предмет».",
+          "words": [
+            "my",
+            "your",
+            "his",
+            "her",
+            "our",
+            "their",
+            "mine",
+            "yours",
+            "hers",
+            "book"
+          ]
+        },
+        {
+          "name": "Возвратные местоимения",
+          "text": "Слова к заданию «Возвратные местоимения».",
+          "words": [
+            "myself",
+            "yourself",
+            "himself",
+            "herself",
+            "itself",
+            "ourselves",
+            "themselves",
+            "by",
+            "learn",
+            "do"
+          ]
+        },
+        {
+          "name": "Практика местоимений",
+          "text": "Слова к заданию «Практика местоимений».",
+          "words": [
+            "he",
+            "she",
+            "they",
+            "me",
+            "him",
+            "them",
+            "my",
+            "their",
+            "myself",
+            "ourselves"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "To be и there is/are",
+      "tasks": [
+        {
+          "name": "am, is, are",
+          "text": "Слова к заданию «am, is, are».",
+          "words": [
+            "am",
+            "is",
+            "are",
+            "student",
+            "home",
+            "ready",
+            "tired",
+            "happy",
+            "hungry",
+            "here"
+          ]
+        },
+        {
+          "name": "was, were, will be",
+          "text": "Слова к заданию «was, were, will be».",
+          "words": [
+            "was",
+            "were",
+            "will",
+            "yesterday",
+            "tomorrow",
+            "ready",
+            "park",
+            "home",
+            "late",
+            "early"
+          ]
+        },
+        {
+          "name": "Отрицание и вопрос",
+          "text": "Слова к заданию «Отрицание и вопрос».",
+          "words": [
+            "not",
+            "ready",
+            "tired",
+            "happy",
+            "hungry",
+            "question",
+            "answer",
+            "yes",
+            "no",
+            "here"
+          ]
+        },
+        {
+          "name": "There is и there are",
+          "text": "Слова к заданию «There is и there are».",
+          "words": [
+            "there",
+            "is",
+            "are",
+            "book",
+            "table",
+            "room",
+            "chair",
+            "cafe",
+            "window",
+            "garden"
+          ]
+        },
+        {
+          "name": "Практика to be",
+          "text": "Слова к заданию «Практика to be».",
+          "words": [
+            "am",
+            "is",
+            "are",
+            "was",
+            "were",
+            "will",
+            "there",
+            "home",
+            "ready",
+            "student"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Артикли и рассказ о себе",
+      "tasks": [
+        {
+          "name": "a и an",
+          "text": "Слова к заданию «a и an».",
+          "words": [
+            "a",
+            "an",
+            "apple",
+            "doctor",
+            "cat",
+            "engineer",
+            "book",
+            "idea",
+            "orange",
+            "house"
+          ]
+        },
+        {
+          "name": "Определённый артикль",
+          "text": "Слова к заданию «Определённый артикль».",
+          "words": [
+            "the",
+            "sun",
+            "book",
+            "table",
+            "man",
+            "woman",
+            "park",
+            "house",
+            "music",
+            "film"
+          ]
+        },
+        {
+          "name": "Когда артикль не нужен",
+          "text": "Слова к заданию «Когда артикль не нужен».",
+          "words": [
+            "music",
+            "tea",
+            "coffee",
+            "Moscow",
+            "Russia",
+            "London",
+            "school",
+            "work",
+            "home",
+            "football"
+          ]
+        },
+        {
+          "name": "Рассказ о себе",
+          "text": "Слова к заданию «Рассказ о себе».",
+          "words": [
+            "name",
+            "years",
+            "old",
+            "from",
+            "teacher",
+            "student",
+            "live",
+            "like",
+            "friend",
+            "family"
+          ]
+        },
+        {
+          "name": "Практика артиклей",
+          "text": "Слова к заданию «Практика артиклей».",
+          "words": [
+            "a",
+            "an",
+            "the",
+            "cat",
+            "sun",
+            "tea",
+            "Russia",
+            "engineer",
+            "book",
+            "music"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Прилагательные и сравнение",
+      "tasks": [
+        {
+          "name": "Прилагательное и существительное",
+          "text": "Слова к заданию «Прилагательное и существительное».",
+          "words": [
+            "big",
+            "small",
+            "beautiful",
+            "new",
+            "old",
+            "house",
+            "bag",
+            "car",
+            "room",
+            "garden"
+          ]
+        },
+        {
+          "name": "Сравниваем два предмета",
+          "text": "Слова к заданию «Сравниваем два предмета».",
+          "words": [
+            "taller",
+            "shorter",
+            "bigger",
+            "smaller",
+            "more",
+            "interesting",
+            "beautiful",
+            "than",
+            "brother",
+            "book"
+          ]
+        },
+        {
+          "name": "Самый-самый",
+          "text": "Слова к заданию «Самый-самый».",
+          "words": [
+            "tallest",
+            "shortest",
+            "biggest",
+            "smallest",
+            "most",
+            "beautiful",
+            "best",
+            "worst",
+            "class",
+            "park"
+          ]
+        },
+        {
+          "name": "as … as, too, enough",
+          "text": "Слова к заданию «as … as, too, enough».",
+          "words": [
+            "as",
+            "than",
+            "too",
+            "enough",
+            "heavy",
+            "light",
+            "tall",
+            "old",
+            "young",
+            "fast"
+          ]
+        },
+        {
+          "name": "Практика сравнений",
+          "text": "Слова к заданию «Практика сравнений».",
+          "words": [
+            "better",
+            "best",
+            "shorter",
+            "shortest",
+            "faster",
+            "fastest",
+            "enough",
+            "too",
+            "smaller",
+            "bigger"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Количество: some, any, much, many",
+      "tasks": [
+        {
+          "name": "some и any",
+          "text": "Слова к заданию «some и any».",
+          "words": [
+            "some",
+            "any",
+            "bread",
+            "milk",
+            "water",
+            "tea",
+            "apple",
+            "book",
+            "money",
+            "time"
+          ]
+        },
+        {
+          "name": "much и many",
+          "text": "Слова к заданию «much и many».",
+          "words": [
+            "much",
+            "many",
+            "little",
+            "few",
+            "books",
+            "water",
+            "people",
+            "time",
+            "money",
+            "friends"
+          ]
+        },
+        {
+          "name": "a lot of, a few, a little",
+          "text": "Слова к заданию «a lot of, a few, a little».",
+          "words": [
+            "a lot of",
+            "a few",
+            "a little",
+            "friends",
+            "apples",
+            "water",
+            "time",
+            "books",
+            "money",
+            "people"
+          ]
+        },
+        {
+          "name": "How much и how many",
+          "text": "Слова к заданию «How much и how many».",
+          "words": [
+            "how much",
+            "how many",
+            "money",
+            "books",
+            "water",
+            "people",
+            "time",
+            "apples",
+            "friends",
+            "questions"
+          ]
+        },
+        {
+          "name": "Практика количества",
+          "text": "Слова к заданию «Практика количества».",
+          "words": [
+            "some",
+            "any",
+            "much",
+            "many",
+            "little",
+            "few",
+            "a lot of",
+            "a few",
+            "a little",
+            "how many"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Предлоги места и времени",
+      "tasks": [
+        {
+          "name": "in, on, at: место",
+          "text": "Слова к заданию «in, on, at: место».",
+          "words": [
+            "in",
+            "on",
+            "at",
+            "under",
+            "behind",
+            "between",
+            "bag",
+            "table",
+            "door",
+            "room"
+          ]
+        },
+        {
+          "name": "in, on, at: время",
+          "text": "Слова к заданию «in, on, at: время».",
+          "words": [
+            "in",
+            "on",
+            "at",
+            "Monday",
+            "May",
+            "morning",
+            "seven",
+            "noon",
+            "today",
+            "tomorrow"
+          ]
+        },
+        {
+          "name": "Движение",
+          "text": "Слова к заданию «Движение».",
+          "words": [
+            "to",
+            "into",
+            "out of",
+            "from",
+            "school",
+            "home",
+            "house",
+            "park",
+            "work",
+            "city"
+          ]
+        },
+        {
+          "name": "Полезные фразы",
+          "text": "Слова к заданию «Полезные фразы».",
+          "words": [
+            "by bus",
+            "on foot",
+            "at home",
+            "at work",
+            "on Monday",
+            "in the morning",
+            "go",
+            "work",
+            "home",
+            "bus"
+          ]
+        },
+        {
+          "name": "Практика предлогов",
+          "text": "Слова к заданию «Практика предлогов».",
+          "words": [
+            "on",
+            "in",
+            "at",
+            "under",
+            "by",
+            "Friday",
+            "London",
+            "home",
+            "foot",
+            "noon"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Continuous и числа",
+      "tasks": [
+        {
+          "name": "Present continuous",
+          "text": "Слова к заданию «Present continuous».",
+          "words": [
+            "reading",
+            "cooking",
+            "playing",
+            "working",
+            "studying",
+            "now",
+            "dinner",
+            "outside",
+            "book",
+            "room"
+          ]
+        },
+        {
+          "name": "Отрицание и вопрос",
+          "text": "Слова к заданию «Отрицание и вопрос».",
+          "words": [
+            "sleeping",
+            "working",
+            "going",
+            "reading",
+            "cooking",
+            "not",
+            "question",
+            "answer",
+            "now",
+            "today"
+          ]
+        },
+        {
+          "name": "Past continuous",
+          "text": "Слова к заданию «Past continuous».",
+          "words": [
+            "was",
+            "were",
+            "reading",
+            "playing",
+            "sleeping",
+            "when",
+            "eight",
+            "yesterday",
+            "came",
+            "home"
+          ]
+        },
+        {
+          "name": "Числа и даты",
+          "text": "Слова к заданию «Числа и даты».",
+          "words": [
+            "one",
+            "two",
+            "three",
+            "first",
+            "second",
+            "third",
+            "twenty",
+            "twenty-one",
+            "May",
+            "December"
+          ]
+        },
+        {
+          "name": "Практика continuous и чисел",
+          "text": "Слова к заданию «Практика continuous и чисел».",
+          "words": [
+            "studying",
+            "sleeping",
+            "going",
+            "were",
+            "twenty-fifth",
+            "December",
+            "today",
+            "home",
+            "now",
+            "was"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Модальные глаголы и сложные конструкции",
+      "tasks": [
+        {
+          "name": "can и could",
+          "text": "Слова к заданию «can и could».",
+          "words": [
+            "can",
+            "could",
+            "swim",
+            "help",
+            "speak",
+            "read",
+            "play",
+            "come",
+            "go",
+            "see"
+          ]
+        },
+        {
+          "name": "must, have to, should",
+          "text": "Слова к заданию «must, have to, should».",
+          "words": [
+            "must",
+            "have to",
+            "should",
+            "study",
+            "rest",
+            "work",
+            "go",
+            "help",
+            "start",
+            "stop"
+          ]
+        },
+        {
+          "name": "There is / There are",
+          "text": "Слова к заданию «There is / There are».",
+          "words": [
+            "there is",
+            "there are",
+            "window",
+            "room",
+            "children",
+            "park",
+            "table",
+            "chair",
+            "garden",
+            "cafe"
+          ]
+        },
+        {
+          "name": "Условия",
+          "text": "Слова к заданию «Условия».",
+          "words": [
+            "if",
+            "rains",
+            "come",
+            "will",
+            "stay",
+            "start",
+            "home",
+            "tomorrow",
+            "study",
+            "pass"
+          ]
+        },
+        {
+          "name": "Пассив и практика",
+          "text": "Слова к заданию «Пассив и практика».",
+          "words": [
+            "letter",
+            "written",
+            "house",
+            "built",
+            "called",
+            "read",
+            "made",
+            "wood",
+            "book",
+            "table"
+          ]
+        }
+      ]
+    }
+  ]
+}

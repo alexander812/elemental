@@ -1,0 +1,366 @@
+{
+  "name": "Модальные глаголы и сложные конструкции",
+  "verbs": [],
+  "tasks": [
+    {
+      "id": "can",
+      "name": "can и could",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Умение и возможность",
+          "paragraphs": [
+            "Can — могу, умею сейчас; could — мог или вежливая просьба.",
+            "После can и could глагол стоит без to: I can swim."
+          ],
+          "examples": [
+            "I can swim — Я умею плавать.",
+            "Could you help me? — Вы могли бы мне помочь?"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я умею плавать.",
+          "answer": [
+            "I",
+            "can",
+            "swim."
+          ],
+          "bank": [
+            "can",
+            "swim.",
+            "could",
+            "may",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Ты можешь помочь мне?",
+          "answer": [
+            "Can",
+            "you",
+            "help",
+            "me?"
+          ],
+          "bank": [
+            "you",
+            "help",
+            "me?",
+            "must",
+            "should",
+            "Can"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "must-should",
+      "name": "must, have to, should",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Обязанность и совет",
+          "paragraphs": [
+            "Must — сильная обязанность, have to — вынужденность, should — совет.",
+            "После модальных глаголов — начальная форма без to: must study, should rest."
+          ],
+          "examples": [
+            "You must study — Ты должен учиться.",
+            "You should rest — Тебе следует отдохнуть."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Ты должен учиться.",
+          "answer": [
+            "You",
+            "must",
+            "study."
+          ],
+          "bank": [
+            "must",
+            "study.",
+            "should",
+            "can",
+            "You"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Тебе следует отдохнуть.",
+          "answer": [
+            "You",
+            "should",
+            "rest."
+          ],
+          "bank": [
+            "should",
+            "rest.",
+            "must",
+            "can",
+            "You"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "there",
+      "name": "There is / There are",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Наличие предмета",
+          "paragraphs": [
+            "There is — для одного, there are — для нескольких. Оборот отвечает на вопрос «что есть?»."
+          ],
+          "examples": [
+            "There is a window in the room — В комнате есть окно.",
+            "There are children in the park — В парке есть дети."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "В комнате есть окно.",
+          "answer": [
+            "There",
+            "is",
+            "a",
+            "window",
+            "in",
+            "the",
+            "room."
+          ],
+          "bank": [
+            "is",
+            "a",
+            "window",
+            "in",
+            "the",
+            "room.",
+            "are",
+            "has",
+            "There"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "В парке есть дети.",
+          "answer": [
+            "There",
+            "are",
+            "children",
+            "in",
+            "the",
+            "park."
+          ],
+          "bank": [
+            "are",
+            "children",
+            "in",
+            "the",
+            "park.",
+            "is",
+            "has",
+            "There"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conditional",
+      "name": "Условия",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "If + настоящее, will + будущее",
+          "paragraphs": [
+            "В реальном условии после if используем present simple, в главной части — will + глагол.",
+            "If it rains, I will stay at home."
+          ],
+          "examples": [
+            "If you come, we will start — Если ты придёшь, мы начнём."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Если пойдёт дождь, я останусь дома.",
+          "answer": [
+            "If",
+            "it",
+            "rains,",
+            "I",
+            "will",
+            "stay",
+            "at",
+            "home."
+          ],
+          "bank": [
+            "it",
+            "rains,",
+            "I",
+            "will",
+            "stay",
+            "at",
+            "home.",
+            "will rain",
+            "stayed",
+            "If"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Если ты придёшь, мы начнём.",
+          "answer": [
+            "If",
+            "you",
+            "come,",
+            "we",
+            "will",
+            "start."
+          ],
+          "bank": [
+            "you",
+            "come,",
+            "we",
+            "will",
+            "start.",
+            "came",
+            "will come",
+            "If"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passive",
+      "name": "Пассив и практика",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Когда действие важнее действующего",
+          "paragraphs": [
+            "Пассив = be + третья форма глагола: The letter is written. The house was built.",
+            "Действующий может быть не назван, если он не важен."
+          ],
+          "examples": [
+            "The book was read — Книгу прочитали.",
+            "The table is made of wood — Стол сделан из дерева."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Письмо написано.",
+          "answer": [
+            "The",
+            "letter",
+            "is",
+            "written."
+          ],
+          "bank": [
+            "letter",
+            "is",
+            "written.",
+            "writes",
+            "wrote",
+            "The"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Дом построен.",
+          "answer": [
+            "The",
+            "house",
+            "is",
+            "built."
+          ],
+          "bank": [
+            "house",
+            "is",
+            "built.",
+            "builds",
+            "built",
+            "The"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Меня зовут Анна.",
+          "answer": [
+            "I",
+            "am",
+            "called",
+            "Anna."
+          ],
+          "bank": [
+            "am",
+            "called",
+            "Anna.",
+            "call",
+            "calls",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Книга была прочитана.",
+          "answer": [
+            "The",
+            "book",
+            "was",
+            "read."
+          ],
+          "bank": [
+            "book",
+            "was",
+            "read.",
+            "reads",
+            "reading",
+            "The"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Стол сделан из дерева.",
+          "answer": [
+            "The",
+            "table",
+            "is",
+            "made",
+            "of",
+            "wood."
+          ],
+          "bank": [
+            "table",
+            "is",
+            "made",
+            "of",
+            "wood.",
+            "make",
+            "makes",
+            "The"
+          ]
+        }
+      ]
+    }
+  ]
+}

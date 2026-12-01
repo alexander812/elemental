@@ -18,7 +18,6 @@ import {
 } from '@elemental/ui-kit'
 import type { SelectOption } from '@elemental/ui-kit'
 
-import { POLIGLOT_METADATA } from '../../../transport/poliglot-metadata'
 import { getLanguageName } from '../../../lib/languages'
 import type { CourseLevel } from '../../../lib/types'
 import { ConfirmSheet } from '../../../shared/ui/ConfirmSheet'
@@ -32,7 +31,7 @@ import {
   levelSelected,
   loadCoursesFx,
   screenOpened,
-  POLIGLOT_COURSE_KEY,
+  STRUCTURED_COURSE_KEY,
   $catalog,
   $catalogLoaded,
   $catalogLoading,
@@ -106,15 +105,15 @@ export function CourseSearchView() {
         )
     : ''
 
-  const poliglotSelected = selected.has(POLIGLOT_COURSE_KEY)
-  const hasSelection = poliglotSelected || selectedEntries.length > 0
+  const structuredSelected = selected.has(STRUCTURED_COURSE_KEY)
+  const hasSelection = structuredSelected || selectedEntries.length > 0
 
   const handleLoad = (replace: boolean) => {
     if (!level || !hasSelection || loadPending) return
 
     loadCoursesFx({
       entries: selectedEntries,
-      includePoliglot: poliglotSelected,
+      includeStructured: structuredSelected,
       level,
       lang: effectiveLang,
       userLang,
@@ -132,17 +131,20 @@ export function CourseSearchView() {
       <Box grow padding="m">
         <Stack height="100%" spacing="m">
           <Text as="h2" variant="L / Medium">
-            <FormattedMessage id="course_search_poliglot_section" defaultMessage="Poliglot" />
+            <FormattedMessage id="course_search_structured_section" defaultMessage="Grammar" />
           </Text>
           <CourseSearchCard
             title={intl.formatMessage({
-              id: 'course_search_poliglot_english',
-              defaultMessage: 'Poliglot English',
+              id: 'course_search_structured_course',
+              defaultMessage: 'Simple Tenses',
             })}
-            description={POLIGLOT_METADATA.description}
-            checked={poliglotSelected}
+            description={intl.formatMessage({
+              id: 'course_search_structured_description',
+              defaultMessage: 'Build simple phrases in the present, past and future.',
+            })}
+            checked={structuredSelected}
             disabled={loadPending}
-            onToggle={() => courseToggled(POLIGLOT_COURSE_KEY)}
+            onToggle={() => courseToggled(STRUCTURED_COURSE_KEY)}
           />
           <Text as="h2" variant="L / Medium">
             <FormattedMessage

@@ -1,0 +1,455 @@
+{
+  "name": "Будущее: планы и обещания",
+  "verbs": [
+    {
+      "base": "plan",
+      "thirdPerson": "plans",
+      "past": "planned",
+      "meaning": "планировать",
+      "subject": "I",
+      "subjectRu": "Я",
+      "thirdPersonSubject": false,
+      "presentRu": "планирую",
+      "pastRu": "планировал",
+      "futureRu": "буду планировать"
+    },
+    {
+      "base": "try",
+      "thirdPerson": "tries",
+      "past": "tried",
+      "meaning": "пытаться",
+      "subject": "You",
+      "subjectRu": "Ты",
+      "thirdPersonSubject": false,
+      "presentRu": "пытаешься",
+      "pastRu": "пытался",
+      "futureRu": "будешь пытаться"
+    },
+    {
+      "base": "learn",
+      "thirdPerson": "learns",
+      "past": "learned",
+      "meaning": "учить",
+      "subject": "She",
+      "subjectRu": "Она",
+      "thirdPersonSubject": true,
+      "presentRu": "учит",
+      "pastRu": "учила",
+      "futureRu": "будет учить"
+    },
+    {
+      "base": "join",
+      "thirdPerson": "joins",
+      "past": "joined",
+      "meaning": "присоединяться",
+      "subject": "He",
+      "subjectRu": "Он",
+      "thirdPersonSubject": true,
+      "presentRu": "присоединяется",
+      "pastRu": "присоединялся",
+      "futureRu": "присоединится"
+    },
+    {
+      "base": "bring",
+      "thirdPerson": "brings",
+      "past": "brought",
+      "meaning": "приносить",
+      "subject": "We",
+      "subjectRu": "Мы",
+      "thirdPersonSubject": false,
+      "presentRu": "приносим",
+      "pastRu": "приносили",
+      "futureRu": "будем приносить"
+    },
+    {
+      "base": "send",
+      "thirdPerson": "sends",
+      "past": "sent",
+      "meaning": "отправлять",
+      "subject": "They",
+      "subjectRu": "Они",
+      "thirdPersonSubject": false,
+      "presentRu": "отправляют",
+      "pastRu": "отправляли",
+      "futureRu": "будут отправлять"
+    },
+    {
+      "base": "choose",
+      "thirdPerson": "chooses",
+      "past": "chose",
+      "meaning": "выбирать",
+      "subject": "My brother",
+      "subjectRu": "Мой брат",
+      "thirdPersonSubject": true,
+      "presentRu": "выбирает",
+      "pastRu": "выбирал",
+      "futureRu": "будет выбирать"
+    },
+    {
+      "base": "build",
+      "thirdPerson": "builds",
+      "past": "built",
+      "meaning": "строить",
+      "subject": "The students",
+      "subjectRu": "Студенты",
+      "thirdPersonSubject": false,
+      "presentRu": "строят",
+      "pastRu": "строили",
+      "futureRu": "будут строить"
+    },
+    {
+      "base": "share",
+      "thirdPerson": "shares",
+      "past": "shared",
+      "meaning": "делиться",
+      "subject": "Our teacher",
+      "subjectRu": "Наш учитель",
+      "thirdPersonSubject": true,
+      "presentRu": "делится",
+      "pastRu": "делился",
+      "futureRu": "будет делиться"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "will",
+      "name": "Will: решение и обещание",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Будущее с will",
+          "paragraphs": [
+            "Will + словарная форма глагола. Форма одинаковая для всех лиц.",
+            "Will подходит для решений, обещаний и предположений."
+          ],
+          "table": {
+            "headers": [
+              "Кто",
+              "Форма",
+              "Пример"
+            ],
+            "rows": [
+              [
+                "I",
+                "will + plan",
+                "I will plan the trip."
+              ],
+              [
+                "she",
+                "will + help",
+                "She will help us."
+              ],
+              [
+                "they",
+                "will + come",
+                "They will come later."
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я позвоню завтра.",
+          "answer": [
+            "I",
+            "will",
+            "call",
+            "tomorrow."
+          ],
+          "bank": [
+            "will",
+            "call",
+            "tomorrow.",
+            "called",
+            "calls",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она поможет нам.",
+          "answer": [
+            "She",
+            "will",
+            "help",
+            "us."
+          ],
+          "bank": [
+            "will",
+            "help",
+            "us.",
+            "helped",
+            "helps",
+            "She"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Они придут позже.",
+          "answer": [
+            "They",
+            "will",
+            "come",
+            "later."
+          ],
+          "bank": [
+            "will",
+            "come",
+            "later.",
+            "came",
+            "comes",
+            "They"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negative",
+      "name": "Отрицание с won’t",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Will not и won’t",
+          "paragraphs": [
+            "Отрицание: will not + глагол.",
+            "В разговорной речи will not обычно сокращают до won’t."
+          ],
+          "examples": [
+            "I won’t forget — Я не забуду.",
+            "He won’t be late — Он не опоздает."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Он не опоздает.",
+          "answer": [
+            "He",
+            "won’t",
+            "be",
+            "late."
+          ],
+          "bank": [
+            "won’t",
+            "be",
+            "late.",
+            "will",
+            "was",
+            "He"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мы не забудем.",
+          "answer": [
+            "We",
+            "won’t",
+            "forget."
+          ],
+          "bank": [
+            "won’t",
+            "forget.",
+            "forgot",
+            "will",
+            "We"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "name": "Вопрос с will",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Вопрос о будущем",
+          "paragraphs": [
+            "Will ставим перед тем, кто действует, затем идёт глагол в словарной форме.",
+            "В коротком ответе повторяем will или won’t."
+          ],
+          "table": {
+            "headers": [
+              "Вопрос",
+              "Короткий ответ"
+            ],
+            "rows": [
+              [
+                "Will you come?",
+                "Yes, I will. / No, I won’t."
+              ],
+              [
+                "Will she call?",
+                "Yes, she will. / No, she won’t."
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Ты придёшь завтра?",
+          "answer": [
+            "Will",
+            "you",
+            "come",
+            "tomorrow?"
+          ],
+          "bank": [
+            "you",
+            "come",
+            "tomorrow?",
+            "came",
+            "Do",
+            "Will"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Они будут путешествовать летом?",
+          "answer": [
+            "Will",
+            "they",
+            "travel",
+            "in",
+            "summer?"
+          ],
+          "bank": [
+            "they",
+            "travel",
+            "in",
+            "summer?",
+            "traveled",
+            "Did",
+            "Will"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "Будущее и время",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Слова-подсказки",
+          "paragraphs": [
+            "Эти слова помогают понять, что речь идёт о будущем."
+          ],
+          "table": {
+            "headers": [
+              "Слово",
+              "Значение",
+              "Пример"
+            ],
+            "rows": [
+              [
+                "tomorrow",
+                "завтра",
+                "I will write tomorrow."
+              ],
+              [
+                "next week",
+                "на следующей неделе",
+                "We will meet next week."
+              ],
+              [
+                "soon",
+                "скоро",
+                "She will be back soon."
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мы встретимся на следующей неделе.",
+          "answer": [
+            "We",
+            "will",
+            "meet",
+            "next",
+            "week."
+          ],
+          "bank": [
+            "will",
+            "meet",
+            "next",
+            "week.",
+            "met",
+            "meets",
+            "We"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Он скоро вернётся.",
+          "answer": [
+            "He",
+            "will",
+            "be",
+            "back",
+            "soon."
+          ],
+          "bank": [
+            "will",
+            "be",
+            "back",
+            "soon.",
+            "was",
+            "is",
+            "He"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Проверяем все формы",
+      "matrixQuestions": true,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Проверяем все формы",
+          "paragraphs": [
+            "В вопросах помощник стоит первым, затем идёт тот, кто действует, и словарная форма глагола."
+          ],
+          "table": {
+            "headers": [
+              "Вопрос",
+              "Утверждение",
+              "Отрицание"
+            ],
+            "rows": [
+              [
+                "Will you plan?",
+                "You will plan",
+                "You will not plan"
+              ],
+              [
+                "Do you plan?",
+                "You plan",
+                "You don’t plan"
+              ],
+              [
+                "Did you plan?",
+                "You planned",
+                "You didn’t plan"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

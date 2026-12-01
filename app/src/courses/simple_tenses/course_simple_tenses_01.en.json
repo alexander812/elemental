@@ -1,0 +1,514 @@
+{
+  "name": "Настоящее: что происходит всегда",
+  "verbs": [
+    {
+      "base": "read",
+      "thirdPerson": "reads",
+      "past": "read",
+      "meaning": "читать",
+      "subject": "I",
+      "subjectRu": "Я",
+      "thirdPersonSubject": false,
+      "presentRu": "читаю",
+      "pastRu": "читал",
+      "futureRu": "буду читать"
+    },
+    {
+      "base": "cook",
+      "thirdPerson": "cooks",
+      "past": "cooked",
+      "meaning": "готовить",
+      "subject": "You",
+      "subjectRu": "Ты",
+      "thirdPersonSubject": false,
+      "presentRu": "готовишь",
+      "pastRu": "готовил",
+      "futureRu": "будешь готовить"
+    },
+    {
+      "base": "teach",
+      "thirdPerson": "teaches",
+      "past": "taught",
+      "meaning": "преподавать",
+      "subject": "She",
+      "subjectRu": "Она",
+      "thirdPersonSubject": true,
+      "presentRu": "преподаёт",
+      "pastRu": "преподавала",
+      "futureRu": "будет преподавать"
+    },
+    {
+      "base": "clean",
+      "thirdPerson": "cleans",
+      "past": "cleaned",
+      "meaning": "убирать",
+      "subject": "We",
+      "subjectRu": "Мы",
+      "thirdPersonSubject": false,
+      "presentRu": "убираем",
+      "pastRu": "убирали",
+      "futureRu": "будем убирать"
+    },
+    {
+      "base": "drive",
+      "thirdPerson": "drives",
+      "past": "drove",
+      "meaning": "водить",
+      "subject": "He",
+      "subjectRu": "Он",
+      "thirdPersonSubject": true,
+      "presentRu": "водит",
+      "pastRu": "водил",
+      "futureRu": "будет водить"
+    },
+    {
+      "base": "watch",
+      "thirdPerson": "watches",
+      "past": "watched",
+      "meaning": "смотреть",
+      "subject": "They",
+      "subjectRu": "Они",
+      "thirdPersonSubject": false,
+      "presentRu": "смотрят",
+      "pastRu": "смотрели",
+      "futureRu": "будут смотреть"
+    },
+    {
+      "base": "study",
+      "thirdPerson": "studies",
+      "past": "studied",
+      "meaning": "учиться",
+      "subject": "My sister",
+      "subjectRu": "Моя сестра",
+      "thirdPersonSubject": true,
+      "presentRu": "учится",
+      "pastRu": "училась",
+      "futureRu": "будет учиться"
+    },
+    {
+      "base": "play",
+      "thirdPerson": "plays",
+      "past": "played",
+      "meaning": "играть",
+      "subject": "The children",
+      "subjectRu": "Дети",
+      "thirdPersonSubject": false,
+      "presentRu": "играют",
+      "pastRu": "играли",
+      "futureRu": "будут играть"
+    },
+    {
+      "base": "walk",
+      "thirdPerson": "walks",
+      "past": "walked",
+      "meaning": "гулять",
+      "subject": "Our dog",
+      "subjectRu": "Наша собака",
+      "thirdPersonSubject": true,
+      "presentRu": "гуляет",
+      "pastRu": "гуляла",
+      "futureRu": "будет гулять"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "habits",
+      "name": "Привычки и факты",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Когда действие повторяется",
+          "paragraphs": [
+            "Present simple нужен, когда действие повторяется или остаётся правдой: I read every evening — я читаю каждый вечер.",
+            "Для I, you, we и they форма глагола совпадает со словарной: read, cook, play."
+          ],
+          "examples": [
+            "I read before bed — Я читаю перед сном.",
+            "We cook on Sundays — Мы готовим по воскресеньям.",
+            "They play outside — Они играют на улице."
+          ]
+        },
+        {
+          "kind": "theory",
+          "title": "Порядок слов",
+          "paragraphs": [
+            "Сначала называем того, кто действует, затем глагол, затем остальные части фразы."
+          ],
+          "table": {
+            "headers": [
+              "Кто",
+              "Действие",
+              "Когда"
+            ],
+            "rows": [
+              [
+                "I",
+                "read",
+                "every evening"
+              ],
+              [
+                "We",
+                "cook",
+                "on Sundays"
+              ],
+              [
+                "They",
+                "play",
+                "after school"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я читаю каждый вечер.",
+          "answer": [
+            "I",
+            "read",
+            "every",
+            "evening."
+          ],
+          "bank": [
+            "read",
+            "every",
+            "evening.",
+            "reads",
+            "readed",
+            "I"
+          ],
+          "hint": "read — читать; every evening — каждый вечер"
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мы готовим по воскресеньям.",
+          "answer": [
+            "We",
+            "cook",
+            "on",
+            "Sundays."
+          ],
+          "bank": [
+            "cook",
+            "on",
+            "Sundays.",
+            "cooks",
+            "cooking",
+            "We"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Они играют на улице.",
+          "answer": [
+            "They",
+            "play",
+            "outside."
+          ],
+          "bank": [
+            "play",
+            "outside.",
+            "plays",
+            "played",
+            "They"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "third-person",
+      "name": "Он, она, оно: добавляем -s",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Форма для he, she, it",
+          "paragraphs": [
+            "Если действие выполняет he, she или it, к глаголу добавляется -s: read → reads, cook → cooks.",
+            "Подлежащее может быть выражено не только местоимением: my sister studies, the dog walks."
+          ],
+          "table": {
+            "headers": [
+              "Кто",
+              "Глагол",
+              "Пример"
+            ],
+            "rows": [
+              [
+                "he",
+                "read → reads",
+                "He reads a lot."
+              ],
+              [
+                "she",
+                "cook → cooks",
+                "She cooks dinner."
+              ],
+              [
+                "it",
+                "work → works",
+                "It works well."
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "theory",
+          "title": "Когда добавляем -es",
+          "paragraphs": [
+            "После -s, -sh, -ch, -x и -o удобнее добавлять -es: watch → watches.",
+            "Если глагол заканчивается на согласную + y, буква y превращается в -ies: study → studies."
+          ],
+          "examples": [
+            "She watches films — Она смотрит фильмы.",
+            "My sister studies at home — Моя сестра учится дома."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она готовит ужин.",
+          "answer": [
+            "She",
+            "cooks",
+            "dinner."
+          ],
+          "bank": [
+            "cooks",
+            "dinner.",
+            "cook",
+            "cooking",
+            "She"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мой брат учится.",
+          "answer": [
+            "My",
+            "brother",
+            "studies."
+          ],
+          "bank": [
+            "brother",
+            "studies.",
+            "study",
+            "studied",
+            "My"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Он водит машину.",
+          "answer": [
+            "He",
+            "drives",
+            "a",
+            "car."
+          ],
+          "bank": [
+            "drives",
+            "a",
+            "car.",
+            "drive",
+            "drove",
+            "He"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negatives",
+      "name": "Скажем «нет»",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Отрицание с don’t и doesn’t",
+          "paragraphs": [
+            "Перед глаголом ставим don’t для I, you, we, they и doesn’t для he, she, it.",
+            "Сам глагол остаётся в словарной форме: doesn’t watch, а не doesn’t watches."
+          ],
+          "table": {
+            "headers": [
+              "Кто",
+              "Отрицание",
+              "Пример"
+            ],
+            "rows": [
+              [
+                "I / you / we / they",
+                "don’t",
+                "I don’t watch TV."
+              ],
+              [
+                "he / she / it",
+                "doesn’t",
+                "She doesn’t drive."
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я не смотрю телевизор утром.",
+          "answer": [
+            "I",
+            "don’t",
+            "watch",
+            "TV",
+            "in",
+            "the",
+            "morning."
+          ],
+          "bank": [
+            "don’t",
+            "watch",
+            "TV",
+            "in",
+            "the",
+            "morning.",
+            "doesn’t",
+            "watched",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Он не работает в субботу.",
+          "answer": [
+            "He",
+            "doesn’t",
+            "work",
+            "on",
+            "Saturday."
+          ],
+          "bank": [
+            "doesn’t",
+            "work",
+            "on",
+            "Saturday.",
+            "don’t",
+            "worked",
+            "He"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "name": "Спросим о привычках",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Вопрос с Do и Does",
+          "paragraphs": [
+            "Do или Does ставим в начало, затем того, кто действует, и глагол в словарной форме.",
+            "В коротком ответе повторяем do/does или don’t/doesn’t: Yes, I do. / No, she doesn’t."
+          ],
+          "table": {
+            "headers": [
+              "Вопрос",
+              "Короткий ответ"
+            ],
+            "rows": [
+              [
+                "Do you read?",
+                "Yes, I do. / No, I don’t."
+              ],
+              [
+                "Does she cook?",
+                "Yes, she does. / No, she doesn’t."
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Ты играешь в теннис?",
+          "answer": [
+            "Do",
+            "you",
+            "play",
+            "tennis?"
+          ],
+          "bank": [
+            "you",
+            "play",
+            "tennis?",
+            "Does",
+            "played",
+            "Do"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она говорит по-французски?",
+          "answer": [
+            "Does",
+            "she",
+            "speak",
+            "French?"
+          ],
+          "bank": [
+            "she",
+            "speak",
+            "French?",
+            "Do",
+            "spoke",
+            "Does"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Проверяем все формы",
+      "matrixQuestions": true,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Одна схема — три времени",
+          "paragraphs": [
+            "Сначала выбери время, затем форму: вопрос, утверждение или отрицание.",
+            "В present simple помощники — do и does, в past simple — did, в future simple — will."
+          ],
+          "table": {
+            "headers": [
+              "Вопрос",
+              "Утверждение",
+              "Отрицание"
+            ],
+            "rows": [
+              [
+                "Will you cook?",
+                "You will cook",
+                "You will not cook"
+              ],
+              [
+                "Do you cook?",
+                "You cook",
+                "You don’t cook"
+              ],
+              [
+                "Did you cook?",
+                "You cooked",
+                "You didn’t cook"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

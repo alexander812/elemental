@@ -1,8 +1,8 @@
-import poliglot from '../courses/poliglot/course_poliglot.en.json'
-import type { PoliglotLessonData } from '../courses/poliglot/lesson-one'
+import simpleTenses from '../courses/simple_tenses/course_simple_tenses.en.json'
 import type { CardSet, Course, Lesson } from '../lib/types'
+import type { StructuredLessonData } from '../lib/structured'
 import { fetchCatalogCourse } from './catalog'
-import { fetchPoliglotVocabulary } from './poliglot-vocabulary'
+import { fetchStructuredVocabulary } from './structured-vocabulary'
 
 export async function buildReadyContent(course: Course): Promise<{
   lessons: Lesson[]
@@ -11,16 +11,16 @@ export async function buildReadyContent(course: Course): Promise<{
   const source = course.source
   if (!source) return { lessons: [], sets: [] }
 
-  if (source.kind === 'poliglot') {
+  if (source.kind === 'structured') {
     return {
-      lessons: poliglot.lessons.map((lesson) => ({
+      lessons: simpleTenses.lessons.map((lesson) => ({
         id: `${course.id}:lesson:${lesson.id}`,
         courseId: course.id,
         name: lesson.name,
         order: lesson.order,
       })),
       // Lightweight task metadata keeps lesson counts and saved completion visible.
-      sets: poliglot.lessons.flatMap((lesson) =>
+      sets: simpleTenses.lessons.flatMap((lesson) =>
         lesson.tasks.map((task, order) => ({
           id: `${course.id}:lesson:${lesson.id}:set:${task.id}`,
           lessonId: `${course.id}:lesson:${lesson.id}`,
@@ -91,48 +91,32 @@ export async function buildReadyContent(course: Course): Promise<{
   return { lessons, sets }
 }
 
-const poliglotFiles = import.meta.glob<string>('../courses/poliglot/course_poliglot_*.en.json', {
-  query: '?url',
-  import: 'default',
-  eager: true,
-})
+const structuredFiles = import.meta.glob<string>(
+  '../courses/simple_tenses/course_simple_tenses_*.en.json',
+  {
+    query: '?url',
+    import: 'default',
+    eager: true,
+  }
+)
 
 export async function buildReadyLesson(course: Course, lessonId: string): Promise<CardSet[]> {
-  const lesson = poliglot.lessons.find((item) => `${course.id}:lesson:${item.id}` === lessonId)
-  if (course.source?.kind !== 'poliglot' || !lesson) return []
-  const url = poliglotFiles[`../courses/poliglot/${lesson.file}`]
-  if (!url) throw new Error('poliglot_lesson_not_found')
+  const lesson = simpleTenses.lessons.find(
+    (item) => `${course.id}:lesson:${item.id}` === lessonId
+  )
+  if (course.source?.kind !== 'structured' || !lesson) return []
+
+  const url = structuredFiles[`../courses/simple_tenses/${lesson.file}`]
+  if (!url) throw new Error('structured_lesson_not_found')
+
   const response = await fetch(url)
-  if (!response.ok) throw new Error('poliglot_download_failed')
-  const data = await response.json()
-  if (lesson.kind === 'exercises') {
-    const { parseExercises } = await import('../courses/poliglot/exercises')
-    return parseExercises(data).map((category, order) => {
-      const setId = `${lessonId}:set:${category.id}`
-      return {
-        id: setId,
-        lessonId,
-        name: category.name,
-        active: true,
-        order,
-        swapped: false,
-        examPassed: false,
-        texts: {},
-        cards: category.cards.map((card, index) => ({
-          id: `${setId}:card:${index}`,
-          texts: { [course.userLang]: card.original, [course.lang]: card.translation },
-          learned: false,
-          deleted: false,
-          voiceCheck: null,
-          writeCheck: null,
-        })),
-        phraseTask: { pages: category.pages, pageIndex: 0, solved: [] },
-      }
-    })
-  }
-  const { parseLessonOne } = await import('../courses/poliglot/lesson-one')
-  const tasks = parseLessonOne(data as PoliglotLessonData)
-  const vocabulary = await fetchPoliglotVocabulary(lesson.order, tasks.length)
+  if (!response.ok) throw new Error('structured_download_failed')
+
+  const data = (await response.json()) as StructuredLessonData
+  const { parseStructuredLesson } = await import('../courses/simple_tenses/parser')
+  const tasks = parseStructuredLesson(data)
+  const vocabulary = await fetchStructuredVocabulary(lesson.order, tasks.length)
+
   return tasks.map((task, order) => ({
     id: `${lessonId}:set:${task.id}`,
     lessonId,
@@ -145,7 +129,8 @@ export async function buildReadyLesson(course: Course, lessonId: string): Promis
     cards: [],
     phraseTask: {
       pages: task.pages.flatMap((page, index) =>
-        page.kind === 'question' && task.pages.findIndex((item) => item.kind === 'question') === index
+        page.kind === 'question' &&
+        task.pages.findIndex((item) => item.kind === 'question') === index
           ? [vocabulary[order], page]
           : [page]
       ),

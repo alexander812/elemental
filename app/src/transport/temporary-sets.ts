@@ -1,4 +1,4 @@
-import type { PoliglotVocabularyPage } from '../courses/poliglot/lesson-one'
+import type { StructuredVocabularyPage } from '../lib/structured'
 import type { CardSet } from '../lib/types'
 import { readContentSets } from './ready-content'
 
@@ -27,7 +27,7 @@ export function writeTemporarySets(updated: CardSet[]): void {
 
 export function createTemporaryVocabularySet(
   parentSetId: string,
-  page: PoliglotVocabularyPage
+  page: StructuredVocabularyPage
 ): string {
   const parent = readContentSets().find((set) => set.id === parentSetId)
   if (!parent) throw new Error('vocabulary_parent_not_found')

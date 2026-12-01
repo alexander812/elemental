@@ -1,0 +1,526 @@
+{
+  "name": "Три времени вместе",
+  "verbs": [
+    {
+      "base": "need",
+      "thirdPerson": "needs",
+      "past": "needed",
+      "meaning": "нуждаться",
+      "subject": "I",
+      "subjectRu": "Я",
+      "thirdPersonSubject": false,
+      "presentRu": "нуждаюсь",
+      "pastRu": "нуждался",
+      "futureRu": "буду нуждаться"
+    },
+    {
+      "base": "want",
+      "thirdPerson": "wants",
+      "past": "wanted",
+      "meaning": "хотеть",
+      "subject": "You",
+      "subjectRu": "Ты",
+      "thirdPersonSubject": false,
+      "presentRu": "хочешь",
+      "pastRu": "хотел",
+      "futureRu": "будешь хотеть"
+    },
+    {
+      "base": "ask",
+      "thirdPerson": "asks",
+      "past": "asked",
+      "meaning": "спрашивать",
+      "subject": "He",
+      "subjectRu": "Он",
+      "thirdPersonSubject": true,
+      "presentRu": "спрашивает",
+      "pastRu": "спрашивал",
+      "futureRu": "будет спрашивать"
+    },
+    {
+      "base": "answer",
+      "thirdPerson": "answers",
+      "past": "answered",
+      "meaning": "отвечать",
+      "subject": "She",
+      "subjectRu": "Она",
+      "thirdPersonSubject": true,
+      "presentRu": "отвечает",
+      "pastRu": "отвечала",
+      "futureRu": "будет отвечать"
+    },
+    {
+      "base": "remember",
+      "thirdPerson": "remembers",
+      "past": "remembered",
+      "meaning": "помнить",
+      "subject": "We",
+      "subjectRu": "Мы",
+      "thirdPersonSubject": false,
+      "presentRu": "помним",
+      "pastRu": "помнили",
+      "futureRu": "будем помнить"
+    },
+    {
+      "base": "forget",
+      "thirdPerson": "forgets",
+      "past": "forgot",
+      "meaning": "забывать",
+      "subject": "They",
+      "subjectRu": "Они",
+      "thirdPersonSubject": false,
+      "presentRu": "забывают",
+      "pastRu": "забыли",
+      "futureRu": "будут забывать"
+    },
+    {
+      "base": "decide",
+      "thirdPerson": "decides",
+      "past": "decided",
+      "meaning": "решать",
+      "subject": "My friend",
+      "subjectRu": "Мой друг",
+      "thirdPersonSubject": true,
+      "presentRu": "решает",
+      "pastRu": "решал",
+      "futureRu": "будет решать"
+    },
+    {
+      "base": "change",
+      "thirdPerson": "changes",
+      "past": "changed",
+      "meaning": "менять",
+      "subject": "The city",
+      "subjectRu": "Город",
+      "thirdPersonSubject": true,
+      "presentRu": "меняет",
+      "pastRu": "менял",
+      "futureRu": "будет менять"
+    },
+    {
+      "base": "help",
+      "thirdPerson": "helps",
+      "past": "helped",
+      "meaning": "помогать",
+      "subject": "The neighbors",
+      "subjectRu": "Соседи",
+      "thirdPersonSubject": false,
+      "presentRu": "помогают",
+      "pastRu": "помогали",
+      "futureRu": "будут помогать"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "choose-tense",
+      "name": "Как выбрать время",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Смотри на подсказки",
+          "paragraphs": [
+            "Слова-маркеры подсказывают, какое время выбрать."
+          ],
+          "table": {
+            "headers": [
+              "Когда",
+              "Время",
+              "Пример"
+            ],
+            "rows": [
+              [
+                "обычно, всегда, каждый день",
+                "present simple",
+                "I walk every day."
+              ],
+              [
+                "вчера, прошлой ночью",
+                "past simple",
+                "I walked yesterday."
+              ],
+              [
+                "завтра, скоро",
+                "future simple",
+                "I will walk tomorrow."
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Обычно я хожу пешком.",
+          "answer": [
+            "I",
+            "usually",
+            "walk."
+          ],
+          "bank": [
+            "usually",
+            "walk.",
+            "walked",
+            "will",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Вчера я ходил пешком.",
+          "answer": [
+            "I",
+            "walked",
+            "yesterday."
+          ],
+          "bank": [
+            "walked",
+            "yesterday.",
+            "walk",
+            "will",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Завтра я пойду пешком.",
+          "answer": [
+            "I",
+            "will",
+            "walk",
+            "tomorrow."
+          ],
+          "bank": [
+            "will",
+            "walk",
+            "tomorrow.",
+            "walked",
+            "I"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "name": "Вопросы в трёх временах",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Do, did или will?",
+          "paragraphs": [
+            "Помощник показывает время. После помощника глагол стоит в словарной форме."
+          ],
+          "table": {
+            "headers": [
+              "Время",
+              "Помощник",
+              "Пример"
+            ],
+            "rows": [
+              [
+                "present",
+                "do / does",
+                "Do you need help?"
+              ],
+              [
+                "past",
+                "did",
+                "Did you need help?"
+              ],
+              [
+                "future",
+                "will",
+                "Will you need help?"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Тебе нужна помощь?",
+          "answer": [
+            "Do",
+            "you",
+            "need",
+            "help?"
+          ],
+          "bank": [
+            "you",
+            "need",
+            "help?",
+            "Did",
+            "needed",
+            "Do"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Тебе нужна была помощь?",
+          "answer": [
+            "Did",
+            "you",
+            "need",
+            "help?"
+          ],
+          "bank": [
+            "you",
+            "need",
+            "help?",
+            "Do",
+            "needed",
+            "Did"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Тебе будет нужна помощь?",
+          "answer": [
+            "Will",
+            "you",
+            "need",
+            "help?"
+          ],
+          "bank": [
+            "you",
+            "need",
+            "help?",
+            "Did",
+            "needed",
+            "Will"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negatives",
+      "name": "Отрицания в трёх временах",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Don’t, didn’t, won’t",
+          "paragraphs": [
+            "У каждого времени свой помощник для отрицания. Сам глагол остаётся в словарной форме."
+          ],
+          "table": {
+            "headers": [
+              "Время",
+              "Отрицание",
+              "Пример"
+            ],
+            "rows": [
+              [
+                "present",
+                "don’t / doesn’t",
+                "I don’t ask."
+              ],
+              [
+                "past",
+                "didn’t",
+                "I didn’t ask."
+              ],
+              [
+                "future",
+                "won’t",
+                "I won’t ask."
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я не забываю имена.",
+          "answer": [
+            "I",
+            "don’t",
+            "forget",
+            "names."
+          ],
+          "bank": [
+            "don’t",
+            "forget",
+            "names.",
+            "forgot",
+            "won’t",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я не забыл имя.",
+          "answer": [
+            "I",
+            "didn’t",
+            "forget",
+            "the",
+            "name."
+          ],
+          "bank": [
+            "didn’t",
+            "forget",
+            "the",
+            "name.",
+            "forgot",
+            "don’t",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я не забуду имя.",
+          "answer": [
+            "I",
+            "won’t",
+            "forget",
+            "the",
+            "name."
+          ],
+          "bank": [
+            "won’t",
+            "forget",
+            "the",
+            "name.",
+            "forgot",
+            "don’t",
+            "I"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short-answers",
+      "name": "Короткие ответы",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Yes и No без повторов",
+          "paragraphs": [
+            "В коротком ответе повторяем только помощник."
+          ],
+          "table": {
+            "headers": [
+              "Вопрос",
+              "Да",
+              "Нет"
+            ],
+            "rows": [
+              [
+                "Do you help?",
+                "Yes, I do.",
+                "No, I don’t."
+              ],
+              [
+                "Did you help?",
+                "Yes, I did.",
+                "No, I didn’t."
+              ],
+              [
+                "Will you help?",
+                "Yes, I will.",
+                "No, I won’t."
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Ты поможешь? — Да.",
+          "answer": [
+            "Yes,",
+            "I",
+            "will."
+          ],
+          "bank": [
+            "I",
+            "will.",
+            "do",
+            "did",
+            "Yes,"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Ты помог? — Нет.",
+          "answer": [
+            "No,",
+            "I",
+            "didn’t."
+          ],
+          "bank": [
+            "I",
+            "didn’t.",
+            "don’t",
+            "won’t",
+            "No,"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Ты помогаешь? — Да.",
+          "answer": [
+            "Yes,",
+            "I",
+            "do."
+          ],
+          "bank": [
+            "I",
+            "do.",
+            "did",
+            "will",
+            "Yes,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Итоговая матрица",
+      "matrixQuestions": true,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Итоговая схема",
+          "paragraphs": [
+            "Одна схема помогает собрать вопрос, утверждение и отрицание в трёх временах."
+          ],
+          "table": {
+            "headers": [
+              "Вопрос",
+              "Утверждение",
+              "Отрицание"
+            ],
+            "rows": [
+              [
+                "Will you decide?",
+                "You will decide",
+                "You will not decide"
+              ],
+              [
+                "Do you decide?",
+                "You decide",
+                "You don’t decide"
+              ],
+              [
+                "Did you decide?",
+                "You decided",
+                "You didn’t decide"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

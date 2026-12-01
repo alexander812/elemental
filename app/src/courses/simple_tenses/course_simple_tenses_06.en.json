@@ -1,0 +1,382 @@
+{
+  "name": "To be и there is/are",
+  "verbs": [],
+  "tasks": [
+    {
+      "id": "present",
+      "name": "am, is, are",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Глагол to be",
+          "paragraphs": [
+            "В настоящем времени to be принимает формы am, is, are: I am, he/she/it is, you/we/they are.",
+            "To be связывает подлежащее с описанием: I am tired — я устал."
+          ],
+          "table": {
+            "headers": [
+              "Кто",
+              "Форма",
+              "Пример"
+            ],
+            "rows": [
+              [
+                "I",
+                "am",
+                "I am ready."
+              ],
+              [
+                "he / she / it",
+                "is",
+                "She is at home."
+              ],
+              [
+                "you / we / they",
+                "are",
+                "They are students."
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я студент.",
+          "answer": [
+            "I",
+            "am",
+            "a",
+            "student."
+          ],
+          "bank": [
+            "am",
+            "a",
+            "student.",
+            "is",
+            "are",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она дома.",
+          "answer": [
+            "She",
+            "is",
+            "at",
+            "home."
+          ],
+          "bank": [
+            "is",
+            "at",
+            "home.",
+            "am",
+            "are",
+            "She"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "past-future",
+      "name": "was, were, will be",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Прошлое и будущее",
+          "paragraphs": [
+            "В прошлом: I/he/she/it was, you/we/they were.",
+            "В будущем для всех лиц используется will be."
+          ],
+          "examples": [
+            "I was at home yesterday — Вчера я был дома.",
+            "They will be ready — Они будут готовы."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Вчера я был дома.",
+          "answer": [
+            "I",
+            "was",
+            "at",
+            "home",
+            "yesterday."
+          ],
+          "bank": [
+            "was",
+            "at",
+            "home",
+            "yesterday.",
+            "were",
+            "am",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Они будут готовы.",
+          "answer": [
+            "They",
+            "will",
+            "be",
+            "ready."
+          ],
+          "bank": [
+            "will",
+            "be",
+            "ready.",
+            "was",
+            "are",
+            "They"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negative-question",
+      "name": "Отрицание и вопрос",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Not и порядок слов",
+          "paragraphs": [
+            "Отрицание: am/is/are + not. Вопрос: форма be ставится перед подлежащим.",
+            "Короткий ответ повторяет be: Yes, I am. / No, she isn’t."
+          ],
+          "examples": [
+            "He is not tired — Он не устал.",
+            "Are you ready? — Ты готов?"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Он не устал.",
+          "answer": [
+            "He",
+            "is",
+            "not",
+            "tired."
+          ],
+          "bank": [
+            "is",
+            "not",
+            "tired.",
+            "doesn’t",
+            "He"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Ты готов?",
+          "answer": [
+            "Are",
+            "you",
+            "ready?"
+          ],
+          "bank": [
+            "you",
+            "ready?",
+            "Do",
+            "is",
+            "Are"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "there",
+      "name": "There is и there are",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Есть или находится",
+          "paragraphs": [
+            "There is — для одного предмета, there are — для нескольких.",
+            "Оборот сообщает, что что-то есть или находится в месте: There is a book on the table."
+          ],
+          "examples": [
+            "There is a cafe here — Здесь есть кафе.",
+            "There are chairs in the room — В комнате есть стулья."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "На столе есть книга.",
+          "answer": [
+            "There",
+            "is",
+            "a",
+            "book",
+            "on",
+            "the",
+            "table."
+          ],
+          "bank": [
+            "is",
+            "a",
+            "book",
+            "on",
+            "the",
+            "table.",
+            "are",
+            "have",
+            "There"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "В комнате есть стулья.",
+          "answer": [
+            "There",
+            "are",
+            "chairs",
+            "in",
+            "the",
+            "room."
+          ],
+          "bank": [
+            "are",
+            "chairs",
+            "in",
+            "the",
+            "room.",
+            "is",
+            "has",
+            "There"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Практика to be",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Проверяем формы",
+          "paragraphs": [
+            "Сначала выбери am/is/are, was/were или will be, затем построй вопрос или отрицание."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я не голоден.",
+          "answer": [
+            "I",
+            "am",
+            "not",
+            "hungry."
+          ],
+          "bank": [
+            "am",
+            "not",
+            "hungry.",
+            "is",
+            "are",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она была в парке.",
+          "answer": [
+            "She",
+            "was",
+            "in",
+            "the",
+            "park."
+          ],
+          "bank": [
+            "was",
+            "in",
+            "the",
+            "park.",
+            "were",
+            "is",
+            "She"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мы будем дома.",
+          "answer": [
+            "We",
+            "will",
+            "be",
+            "at",
+            "home."
+          ],
+          "bank": [
+            "will",
+            "be",
+            "at",
+            "home.",
+            "was",
+            "are",
+            "We"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Есть ли здесь кафе?",
+          "answer": [
+            "Is",
+            "there",
+            "a",
+            "cafe",
+            "here?"
+          ],
+          "bank": [
+            "there",
+            "a",
+            "cafe",
+            "here?",
+            "Are",
+            "has",
+            "Is"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "На столе есть яблоки.",
+          "answer": [
+            "There",
+            "are",
+            "apples",
+            "on",
+            "the",
+            "table."
+          ],
+          "bank": [
+            "are",
+            "apples",
+            "on",
+            "the",
+            "table.",
+            "is",
+            "has",
+            "There"
+          ]
+        }
+      ]
+    }
+  ]
+}

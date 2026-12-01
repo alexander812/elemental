@@ -1,0 +1,356 @@
+{
+  "name": "Простые времена",
+  "description": "Строим простые фразы в настоящем, прошлом и будущем.",
+  "lang": "en",
+  "userLang": "ru",
+  "lessons": [
+    {
+      "id": "1",
+      "name": "Настоящее: что происходит всегда",
+      "order": 0,
+      "file": "course_simple_tenses_01.en.json",
+      "kind": "lesson",
+      "tasks": [
+        {
+          "id": "habits",
+          "name": "Привычки и факты"
+        },
+        {
+          "id": "third-person",
+          "name": "Он, она, оно: добавляем -s"
+        },
+        {
+          "id": "negatives",
+          "name": "Скажем «нет»"
+        },
+        {
+          "id": "questions",
+          "name": "Спросим о привычках"
+        },
+        {
+          "id": "review",
+          "name": "Проверяем все формы"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Прошлое: что уже случилось",
+      "order": 1,
+      "file": "course_simple_tenses_02.en.json",
+      "kind": "lesson",
+      "tasks": [
+        {
+          "id": "regular",
+          "name": "Правильные глаголы: -ed"
+        },
+        {
+          "id": "irregular",
+          "name": "Неправильные глаголы"
+        },
+        {
+          "id": "negative",
+          "name": "Отрицание с didn’t"
+        },
+        {
+          "id": "question",
+          "name": "Вопрос с did"
+        },
+        {
+          "id": "review",
+          "name": "Проверяем все формы"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Будущее: планы и обещания",
+      "order": 2,
+      "file": "course_simple_tenses_03.en.json",
+      "kind": "lesson",
+      "tasks": [
+        {
+          "id": "will",
+          "name": "Will: решение и обещание"
+        },
+        {
+          "id": "negative",
+          "name": "Отрицание с won’t"
+        },
+        {
+          "id": "question",
+          "name": "Вопрос с will"
+        },
+        {
+          "id": "time",
+          "name": "Будущее и время"
+        },
+        {
+          "id": "review",
+          "name": "Проверяем все формы"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Три времени вместе",
+      "order": 3,
+      "file": "course_simple_tenses_04.en.json",
+      "kind": "lesson",
+      "tasks": [
+        {
+          "id": "choose-tense",
+          "name": "Как выбрать время"
+        },
+        {
+          "id": "questions",
+          "name": "Вопросы в трёх временах"
+        },
+        {
+          "id": "negatives",
+          "name": "Отрицания в трёх временах"
+        },
+        {
+          "id": "short-answers",
+          "name": "Короткие ответы"
+        },
+        {
+          "id": "review",
+          "name": "Итоговая матрица"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Местоимения и принадлежность",
+      "order": 4,
+      "file": "course_simple_tenses_05.en.json",
+      "kind": "lesson",
+      "tasks": [
+        {
+          "id": "subject",
+          "name": "Кто действует"
+        },
+        {
+          "id": "object",
+          "name": "Кого и кому"
+        },
+        {
+          "id": "possessive",
+          "name": "Чей предмет"
+        },
+        {
+          "id": "reflexive",
+          "name": "Возвратные местоимения"
+        },
+        {
+          "id": "review",
+          "name": "Практика местоимений"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "To be и there is/are",
+      "order": 5,
+      "file": "course_simple_tenses_06.en.json",
+      "kind": "lesson",
+      "tasks": [
+        {
+          "id": "present",
+          "name": "am, is, are"
+        },
+        {
+          "id": "past-future",
+          "name": "was, were, will be"
+        },
+        {
+          "id": "negative-question",
+          "name": "Отрицание и вопрос"
+        },
+        {
+          "id": "there",
+          "name": "There is и there are"
+        },
+        {
+          "id": "review",
+          "name": "Практика to be"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Артикли и рассказ о себе",
+      "order": 6,
+      "file": "course_simple_tenses_07.en.json",
+      "kind": "lesson",
+      "tasks": [
+        {
+          "id": "a-an",
+          "name": "a и an"
+        },
+        {
+          "id": "the",
+          "name": "Определённый артикль"
+        },
+        {
+          "id": "zero",
+          "name": "Когда артикль не нужен"
+        },
+        {
+          "id": "intro",
+          "name": "Рассказ о себе"
+        },
+        {
+          "id": "review",
+          "name": "Практика артиклей"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Прилагательные и сравнение",
+      "order": 7,
+      "file": "course_simple_tenses_08.en.json",
+      "kind": "lesson",
+      "tasks": [
+        {
+          "id": "position",
+          "name": "Прилагательное и существительное"
+        },
+        {
+          "id": "comparative",
+          "name": "Сравниваем два предмета"
+        },
+        {
+          "id": "superlative",
+          "name": "Самый-самый"
+        },
+        {
+          "id": "as-too-enough",
+          "name": "as … as, too, enough"
+        },
+        {
+          "id": "review",
+          "name": "Практика сравнений"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Количество: some, any, much, many",
+      "order": 8,
+      "file": "course_simple_tenses_09.en.json",
+      "kind": "lesson",
+      "tasks": [
+        {
+          "id": "some-any",
+          "name": "some и any"
+        },
+        {
+          "id": "much-many",
+          "name": "much и many"
+        },
+        {
+          "id": "lot-few-little",
+          "name": "a lot of, a few, a little"
+        },
+        {
+          "id": "how-much-many",
+          "name": "How much и how many"
+        },
+        {
+          "id": "review",
+          "name": "Практика количества"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Предлоги места и времени",
+      "order": 9,
+      "file": "course_simple_tenses_10.en.json",
+      "kind": "lesson",
+      "tasks": [
+        {
+          "id": "place",
+          "name": "in, on, at: место"
+        },
+        {
+          "id": "time",
+          "name": "in, on, at: время"
+        },
+        {
+          "id": "movement",
+          "name": "Движение"
+        },
+        {
+          "id": "phrases",
+          "name": "Полезные фразы"
+        },
+        {
+          "id": "review",
+          "name": "Практика предлогов"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Continuous и числа",
+      "order": 10,
+      "file": "course_simple_tenses_11.en.json",
+      "kind": "lesson",
+      "tasks": [
+        {
+          "id": "present",
+          "name": "Present continuous"
+        },
+        {
+          "id": "negative-question",
+          "name": "Отрицание и вопрос"
+        },
+        {
+          "id": "past",
+          "name": "Past continuous"
+        },
+        {
+          "id": "numbers",
+          "name": "Числа и даты"
+        },
+        {
+          "id": "review",
+          "name": "Практика continuous и чисел"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Модальные глаголы и сложные конструкции",
+      "order": 11,
+      "file": "course_simple_tenses_12.en.json",
+      "kind": "lesson",
+      "tasks": [
+        {
+          "id": "can",
+          "name": "can и could"
+        },
+        {
+          "id": "must-should",
+          "name": "must, have to, should"
+        },
+        {
+          "id": "there",
+          "name": "There is / There are"
+        },
+        {
+          "id": "conditional",
+          "name": "Условия"
+        },
+        {
+          "id": "passive",
+          "name": "Пассив и практика"
+        }
+      ]
+    }
+  ]
+}

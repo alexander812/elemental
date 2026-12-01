@@ -1,0 +1,345 @@
+{
+  "name": "Артикли и рассказ о себе",
+  "verbs": [],
+  "tasks": [
+    {
+      "id": "a-an",
+      "name": "a и an",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Неопределённый артикль",
+          "paragraphs": [
+            "A ставится перед согласным звуком, an — перед гласным: a book, an apple.",
+            "Артикль нужен, когда предмет называется впервые и не уточняется."
+          ],
+          "examples": [
+            "This is a cat — Это кот.",
+            "She is an engineer — Она инженер."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Это яблоко.",
+          "answer": [
+            "This",
+            "is",
+            "an",
+            "apple."
+          ],
+          "bank": [
+            "is",
+            "an",
+            "apple.",
+            "a",
+            "the",
+            "This"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Он врач.",
+          "answer": [
+            "He",
+            "is",
+            "a",
+            "doctor."
+          ],
+          "bank": [
+            "is",
+            "a",
+            "doctor.",
+            "an",
+            "the",
+            "He"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the",
+      "name": "Определённый артикль",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "The",
+          "paragraphs": [
+            "The ставится, когда предмет уже известен или единственный в своём роде: the sun, the book on the table.",
+            "The не зависит от числа: the book, the books."
+          ],
+          "examples": [
+            "The book is on the table — Книга на столе.",
+            "I see the sun — Я вижу солнце."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Книга на столе.",
+          "answer": [
+            "The",
+            "book",
+            "is",
+            "on",
+            "the",
+            "table."
+          ],
+          "bank": [
+            "book",
+            "is",
+            "on",
+            "the",
+            "table.",
+            "A",
+            "an",
+            "The"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я вижу солнце.",
+          "answer": [
+            "I",
+            "see",
+            "the",
+            "sun."
+          ],
+          "bank": [
+            "see",
+            "the",
+            "sun.",
+            "a",
+            "an",
+            "I"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zero",
+      "name": "Когда артикль не нужен",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Без артикля",
+          "paragraphs": [
+            "Артикль обычно не ставится перед именами, городами, странами и с неисчисляемыми существительными в общем смысле.",
+            "Сравни: I like music — Я люблю музыку; I like the music in this film — мне нравится музыка в этом фильме."
+          ],
+          "examples": [
+            "She lives in Moscow — Она живёт в Москве.",
+            "We are from Russia — Мы из России."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я люблю музыку.",
+          "answer": [
+            "I",
+            "like",
+            "music."
+          ],
+          "bank": [
+            "like",
+            "music.",
+            "the",
+            "a",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она живёт в Москве.",
+          "answer": [
+            "She",
+            "lives",
+            "in",
+            "Moscow."
+          ],
+          "bank": [
+            "lives",
+            "in",
+            "Moscow.",
+            "the",
+            "a",
+            "She"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "Рассказ о себе",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Первые фразы о себе",
+          "paragraphs": [
+            "Начни с имени, возраста и места: My name is Anna. I am twenty years old. I am from Russia.",
+            "Затем можно сказать о работе и интересах: I am a teacher. I like books and music."
+          ],
+          "examples": [
+            "My name is Anna — Меня зовут Анна.",
+            "I am twenty years old — Мне двадцать лет."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Меня зовут Анна.",
+          "answer": [
+            "My",
+            "name",
+            "is",
+            "Anna."
+          ],
+          "bank": [
+            "name",
+            "is",
+            "Anna.",
+            "I",
+            "am",
+            "My"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мне двадцать лет.",
+          "answer": [
+            "I",
+            "am",
+            "twenty",
+            "years",
+            "old."
+          ],
+          "bank": [
+            "am",
+            "twenty",
+            "years",
+            "old.",
+            "have",
+            "old",
+            "I"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Практика артиклей",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Проверяем артикли",
+          "paragraphs": [
+            "Спроси себя: предмет известен? Он один из многих? Это имя или город?"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Это кот.",
+          "answer": [
+            "This",
+            "is",
+            "a",
+            "cat."
+          ],
+          "bank": [
+            "is",
+            "a",
+            "cat.",
+            "an",
+            "the",
+            "This"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я вижу солнце.",
+          "answer": [
+            "I",
+            "see",
+            "the",
+            "sun."
+          ],
+          "bank": [
+            "see",
+            "the",
+            "sun.",
+            "a",
+            "an",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она любит чай.",
+          "answer": [
+            "She",
+            "likes",
+            "tea."
+          ],
+          "bank": [
+            "likes",
+            "tea.",
+            "the",
+            "a",
+            "She"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мы из России.",
+          "answer": [
+            "We",
+            "are",
+            "from",
+            "Russia."
+          ],
+          "bank": [
+            "are",
+            "from",
+            "Russia.",
+            "the",
+            "a",
+            "We"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Он инженер.",
+          "answer": [
+            "He",
+            "is",
+            "an",
+            "engineer."
+          ],
+          "bank": [
+            "is",
+            "an",
+            "engineer.",
+            "a",
+            "the",
+            "He"
+          ]
+        }
+      ]
+    }
+  ]
+}

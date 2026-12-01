@@ -16,7 +16,7 @@ import {
 } from './ready-content'
 import type { ReadyCourseState } from './ready-content'
 
-export const BACKUP_VERSION = 12
+export const BACKUP_VERSION = 13
 
 export type BackupData = {
   version: number
@@ -49,16 +49,17 @@ const isRecord = (value: unknown): value is Record<string, unknown> =>
 
 function sameCourse(a: Course, b: Course): boolean {
   if (!a.source || !b.source) {
-    return !a.source && !b.source && a.name === b.name && a.kind === b.kind
+    return !a.source && !b.source && a.name === b.name
   }
 
   if (a.lang !== b.lang || a.userLang !== b.userLang || a.source.kind !== b.source.kind)
     return false
 
-  return (
-    a.source.kind === 'poliglot' ||
-    (b.source.kind === 'catalog' && a.source.courseKey === b.source.courseKey)
-  )
+  if (a.source.kind === 'structured') return a.name === b.name
+  if (a.source.kind === 'catalog' && b.source.kind === 'catalog')
+    return a.source.courseKey === b.source.courseKey
+
+  return false
 }
 
 function parseReadyStates(value: unknown): Record<string, ReadyCourseState> {
@@ -290,7 +291,6 @@ export async function applyBackup(data: BackupData, mode: ImportMode): Promise<A
           lang: incoming.lang,
           userLang: incoming.userLang,
           level: incoming.level ?? course.level,
-          kind: incoming.kind,
           source: incoming.source,
           contentSummary: incoming.contentSummary,
         }

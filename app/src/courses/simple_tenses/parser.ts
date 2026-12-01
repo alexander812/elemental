@@ -1,60 +1,16 @@
-import type lessonData from './course_poliglot_01.en.json'
+import type {
+  StructuredLessonData,
+  StructuredLessonVerb,
+  StructuredPage,
+  StructuredPageData,
+  StructuredQuestionPage,
+  StructuredTask,
+} from '../../lib/structured'
 
-export type PoliglotTable = {
-  headers: string[]
-  rows: string[][]
-}
+const buildMatrixQuestions = (verbs: StructuredLessonVerb[]): StructuredQuestionPage[] => {
+  const total = verbs.length
 
-export type PoliglotTheoryPage = {
-  kind: 'theory'
-  title: string
-  paragraphs?: string[]
-  examples?: string[]
-  table?: PoliglotTable
-}
-
-export type PoliglotQuestionPage = {
-  kind: 'question'
-  title: string
-  prompt: string
-  answer: string[]
-  bank: string[]
-  hint?: string
-}
-
-export type PoliglotVocabularyPage = {
-  kind: 'vocabulary'
-  title: string
-  texts: Record<string, string>
-  words: { original: string; translation: string }[]
-}
-
-export type PoliglotPage = PoliglotTheoryPage | PoliglotQuestionPage | PoliglotVocabularyPage
-
-export type PoliglotTask = {
-  id: string
-  name: string
-  pages: PoliglotPage[]
-}
-
-export type PoliglotLessonData = typeof lessonData
-
-type LessonVerb = {
-  base: string
-  thirdPerson: string
-  past: string
-  meaning: string
-  subject: string
-  subjectRu: string
-  thirdPersonSubject: boolean
-  presentRu: string
-  pastRu: string
-  futureRu: string
-}
-
-const buildMatrixQuestions = (LESSON_VERBS: LessonVerb[]): PoliglotQuestionPage[] => {
-  const total = LESSON_VERBS.length
-  return LESSON_VERBS.map<PoliglotQuestionPage>((verb, verbIndex) => {
+  return verbs.map<StructuredQuestionPage>((verb, verbIndex) => {
     const subject = verb.subject === 'I' ? 'I' : verb.subject.toLowerCase()
     const helper = verb.thirdPersonSubject ? 'Does' : 'Do'
     const negative = verb.thirdPersonSubject ? 'doesn’t' : 'don’t'
@@ -127,6 +83,7 @@ const buildMatrixQuestions = (LESSON_VERBS: LessonVerb[]): PoliglotQuestionPage[
     const definition = definitions[verbIndex]
     const words = [...new Set([...definition.answer, ...definition.extra])]
     const offset = (verbIndex % (words.length - 1)) + 1
+
     return {
       kind: 'question',
       title: `Тест ${verbIndex + 1} из ${total}`,
@@ -138,32 +95,25 @@ const buildMatrixQuestions = (LESSON_VERBS: LessonVerb[]): PoliglotQuestionPage[
   })
 }
 
-export const parseLessonOne = (data: PoliglotLessonData): PoliglotTask[] =>
+const toPage = (page: StructuredPageData): StructuredPage => {
+  switch (page.kind) {
+    case 'theory':
+      return page
+    case 'question':
+      return page
+    case 'vocabulary':
+      return page
+    default:
+      throw new Error('structured_invalid_page')
+  }
+}
+
+export const parseStructuredLesson = (data: StructuredLessonData): StructuredTask[] =>
   data.tasks.map((task) => ({
     id: task.id,
     name: task.name,
     pages: [
-      ...task.pages.map((page): PoliglotPage => {
-        if (page.kind === 'theory') return { ...page, kind: 'theory' }
-        if (
-          page.kind === 'question' &&
-          'prompt' in page &&
-          'answer' in page &&
-          'bank' in page &&
-          page.prompt !== undefined &&
-          page.answer !== undefined &&
-          page.bank !== undefined
-        ) {
-          return {
-            ...page,
-            kind: 'question',
-            prompt: page.prompt,
-            answer: page.answer,
-            bank: page.bank,
-          }
-        }
-        throw new Error('poliglot_invalid_page')
-      }),
+      ...task.pages.map(toPage),
       ...(task.matrixQuestions ? buildMatrixQuestions(data.verbs) : []),
     ],
   }))

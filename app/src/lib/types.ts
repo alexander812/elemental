@@ -1,5 +1,5 @@
 import type { LanguageCode } from './languages'
-import type { PoliglotPage } from '../courses/poliglot/lesson-one'
+import type { StructuredPage } from './structured'
 
 export type CardTexts = Partial<Record<LanguageCode, string>>
 
@@ -24,7 +24,7 @@ export interface CardSet {
   texts: CardTexts
   cards: Card[]
   phraseTask?: {
-    pages: PoliglotPage[]
+    pages: StructuredPage[]
     pageIndex: number
     solved: number[]
     vocabularyPassed?: boolean
@@ -48,10 +48,9 @@ export interface Course {
   lang: LanguageCode
   userLang: LanguageCode
   level?: CourseLevel
-  kind?: 'poliglot'
   source?:
     | { kind: 'catalog'; courseKey: string; langFile: string; userLangFile: string }
-    | { kind: 'poliglot' }
+    | { kind: 'structured' }
   contentSummary?: { total: number; completed: number }
 }
 

@@ -7,10 +7,10 @@ import { showToast } from '../../../shared/ui/Toast'
 import * as catalogApi from '../../../transport/catalog'
 import type { CatalogCourseEntry, ReadyCourses } from '../../../transport/catalog'
 import { fetchCourses } from '../../../transport/courses'
-import { loadPoliglot } from '../../../transport/poliglot'
+import { loadStructuredCourse } from '../../../transport/structured'
 import { goToRoot } from '../../navigation/store'
 
-export const POLIGLOT_COURSE_KEY = 'poliglot:en'
+export const STRUCTURED_COURSE_KEY = 'simple_tenses:en'
 
 export const levelSelected = createEvent<CourseLevel>()
 export const languageSelected = createEvent<LanguageCode>()
@@ -28,7 +28,7 @@ export type LoadCoursesResult =
 export const loadCoursesFx = createEffect(
   async (payload: {
     entries: CatalogCourseEntry[]
-    includePoliglot: boolean
+    includeStructured: boolean
     level: CourseLevel
     lang: LanguageCode
     userLang: LanguageCode
@@ -48,8 +48,8 @@ export const loadCoursesFx = createEffect(
       payload.entries.length > 0 ? await catalogApi.applyReadyCourses(ready, payload.level) : ready
     const addedCourseIds = ready.courses.map((course) => course.id)
 
-    if (payload.includePoliglot) {
-      const { courses, lessons, sets, courseId, added } = await loadPoliglot()
+    if (payload.includeStructured) {
+      const { courses, lessons, sets, courseId, added } = await loadStructuredCourse()
       applied = { courses, lessons, sets }
       if (added) addedCourseIds.push(courseId)
     }
@@ -92,7 +92,7 @@ export const $selected = createStore<ReadonlySet<string>>(new Set())
   })
   .on(
     [levelSelected, fetchCatalogFx],
-    (selected) => new Set([...selected].filter((key) => key === POLIGLOT_COURSE_KEY))
+    (selected) => new Set([...selected].filter((key) => key === STRUCTURED_COURSE_KEY))
   )
   .reset(screenOpened)
 

@@ -1,0 +1,372 @@
+{
+  "name": "Прилагательные и сравнение",
+  "verbs": [],
+  "tasks": [
+    {
+      "id": "position",
+      "name": "Прилагательное и существительное",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Где стоит прилагательное",
+          "paragraphs": [
+            "Перед существительным прилагательное не меняется: a big house, two big houses.",
+            "После to be оно описывает подлежащее: The house is big."
+          ],
+          "examples": [
+            "a beautiful bag — красивая сумка",
+            "The bag is beautiful — Сумка красивая."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Это большой дом.",
+          "answer": [
+            "This",
+            "is",
+            "a",
+            "big",
+            "house."
+          ],
+          "bank": [
+            "is",
+            "a",
+            "big",
+            "house.",
+            "bigger",
+            "biggest",
+            "This"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "У неё красивая сумка.",
+          "answer": [
+            "She",
+            "has",
+            "a",
+            "beautiful",
+            "bag."
+          ],
+          "bank": [
+            "has",
+            "a",
+            "beautiful",
+            "bag.",
+            "more",
+            "most",
+            "She"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comparative",
+      "name": "Сравниваем два предмета",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Сравнительная степень",
+          "paragraphs": [
+            "К короткому прилагательному добавляем -er: tall → taller, big → bigger.",
+            "К длинному — more: interesting → more interesting. После сравнения ставим than."
+          ],
+          "examples": [
+            "My brother is taller than me — Мой брат выше меня.",
+            "This book is more interesting — Эта книга интереснее."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мой брат выше меня.",
+          "answer": [
+            "My",
+            "brother",
+            "is",
+            "taller",
+            "than",
+            "me."
+          ],
+          "bank": [
+            "brother",
+            "is",
+            "taller",
+            "than",
+            "me.",
+            "tall",
+            "tallest",
+            "My"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Эта книга интереснее.",
+          "answer": [
+            "This",
+            "book",
+            "is",
+            "more",
+            "interesting."
+          ],
+          "bank": [
+            "book",
+            "is",
+            "more",
+            "interesting.",
+            "most",
+            "interesting",
+            "This"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "superlative",
+      "name": "Самый-самый",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Превосходная степень",
+          "paragraphs": [
+            "К короткому прилагательному добавляем the -est: the tallest.",
+            "К длинному — the most: the most beautiful."
+          ],
+          "examples": [
+            "He is the tallest in the class — Он самый высокий в классе.",
+            "It is the most beautiful park — Это самый красивый парк."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Он самый высокий в классе.",
+          "answer": [
+            "He",
+            "is",
+            "the",
+            "tallest",
+            "in",
+            "the",
+            "class."
+          ],
+          "bank": [
+            "is",
+            "the",
+            "tallest",
+            "in",
+            "the",
+            "class.",
+            "taller",
+            "tall",
+            "He"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Это самый красивый парк.",
+          "answer": [
+            "This",
+            "is",
+            "the",
+            "most",
+            "beautiful",
+            "park."
+          ],
+          "bank": [
+            "is",
+            "the",
+            "most",
+            "beautiful",
+            "park.",
+            "more",
+            "This"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "as-too-enough",
+      "name": "as … as, too, enough",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Равенство и недостаток",
+          "paragraphs": [
+            "as tall as — такой же высокий, как. too heavy — слишком тяжёлый. old enough — достаточно взрослый.",
+            "Too ставим перед прилагательным, enough — после."
+          ],
+          "examples": [
+            "She is as tall as me — Она такая же высокая, как я.",
+            "This bag is too heavy — Эта сумка слишком тяжёлая."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она такая же высокая, как я.",
+          "answer": [
+            "She",
+            "is",
+            "as",
+            "tall",
+            "as",
+            "me."
+          ],
+          "bank": [
+            "is",
+            "as",
+            "tall",
+            "as",
+            "me.",
+            "than",
+            "taller",
+            "She"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Эта сумка слишком тяжёлая.",
+          "answer": [
+            "This",
+            "bag",
+            "is",
+            "too",
+            "heavy."
+          ],
+          "bank": [
+            "bag",
+            "is",
+            "too",
+            "heavy.",
+            "enough",
+            "heavier",
+            "This"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Практика сравнений",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Проверяем степени",
+          "paragraphs": [
+            "Для двух предметов — сравнительная степень, для одного среди всех — превосходная."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Этот фильм лучше.",
+          "answer": [
+            "This",
+            "film",
+            "is",
+            "better."
+          ],
+          "bank": [
+            "film",
+            "is",
+            "better.",
+            "good",
+            "best",
+            "This"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Зимой дни короче.",
+          "answer": [
+            "In",
+            "winter",
+            "days",
+            "are",
+            "shorter."
+          ],
+          "bank": [
+            "winter",
+            "days",
+            "are",
+            "shorter.",
+            "short",
+            "shortest",
+            "In"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Это самый быстрый поезд.",
+          "answer": [
+            "This",
+            "is",
+            "the",
+            "fastest",
+            "train."
+          ],
+          "bank": [
+            "is",
+            "the",
+            "fastest",
+            "train.",
+            "faster",
+            "fast",
+            "This"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Он достаточно взрослый.",
+          "answer": [
+            "He",
+            "is",
+            "old",
+            "enough."
+          ],
+          "bank": [
+            "is",
+            "old",
+            "enough.",
+            "too",
+            "older",
+            "He"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Моя комната меньше.",
+          "answer": [
+            "My",
+            "room",
+            "is",
+            "smaller."
+          ],
+          "bank": [
+            "room",
+            "is",
+            "smaller.",
+            "small",
+            "smallest",
+            "My"
+          ]
+        }
+      ]
+    }
+  ]
+}

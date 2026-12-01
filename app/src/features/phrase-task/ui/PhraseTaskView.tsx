@@ -6,7 +6,7 @@ import { FormattedMessage, useIntl } from 'react-intl'
 import { IconCheck, IconChevronRight, IconClose, IconViewList, IconSound } from '@elemental/icons'
 import { BottomSheet, Box, Button, ButtonIcon, Header } from '@elemental/ui-kit'
 
-import type { PoliglotQuestionPage, PoliglotTable } from '../../../courses/poliglot/lesson-one'
+import type { StructuredQuestionPage, StructuredTable } from '../../../lib/structured'
 import { isPhraseCorrect, normalizePhrase } from '../../../lib/phraseAnswer'
 import {
   playDisappointment,
@@ -54,7 +54,7 @@ function TheoryTable({
   titleId,
   interactive,
 }: {
-  table: PoliglotTable
+  table: StructuredTable
   titleId: string
   interactive: boolean
 }) {
@@ -166,7 +166,7 @@ function PhraseQuestion({
   selected,
   onSelect,
 }: {
-  page: PoliglotQuestionPage
+  page: StructuredQuestionPage
   solved: boolean
   attempts: number
   failedQuestion: boolean

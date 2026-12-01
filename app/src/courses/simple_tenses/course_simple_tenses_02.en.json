@@ -1,0 +1,500 @@
+{
+  "name": "Прошлое: что уже случилось",
+  "verbs": [
+    {
+      "base": "visit",
+      "thirdPerson": "visits",
+      "past": "visited",
+      "meaning": "навещать",
+      "subject": "I",
+      "subjectRu": "Я",
+      "thirdPersonSubject": false,
+      "presentRu": "навещаю",
+      "pastRu": "навещал",
+      "futureRu": "буду навещать"
+    },
+    {
+      "base": "finish",
+      "thirdPerson": "finishes",
+      "past": "finished",
+      "meaning": "заканчивать",
+      "subject": "You",
+      "subjectRu": "Ты",
+      "thirdPersonSubject": false,
+      "presentRu": "заканчиваешь",
+      "pastRu": "заканчивал",
+      "futureRu": "будешь заканчивать"
+    },
+    {
+      "base": "start",
+      "thirdPerson": "starts",
+      "past": "started",
+      "meaning": "начинать",
+      "subject": "He",
+      "subjectRu": "Он",
+      "thirdPersonSubject": true,
+      "presentRu": "начинает",
+      "pastRu": "начинал",
+      "futureRu": "будет начинать"
+    },
+    {
+      "base": "call",
+      "thirdPerson": "calls",
+      "past": "called",
+      "meaning": "звонить",
+      "subject": "She",
+      "subjectRu": "Она",
+      "thirdPersonSubject": true,
+      "presentRu": "звонит",
+      "pastRu": "звонила",
+      "futureRu": "будет звонить"
+    },
+    {
+      "base": "wait",
+      "thirdPerson": "waits",
+      "past": "waited",
+      "meaning": "ждать",
+      "subject": "We",
+      "subjectRu": "Мы",
+      "thirdPersonSubject": false,
+      "presentRu": "ждём",
+      "pastRu": "ждали",
+      "futureRu": "будем ждать"
+    },
+    {
+      "base": "travel",
+      "thirdPerson": "travels",
+      "past": "traveled",
+      "meaning": "путешествовать",
+      "subject": "They",
+      "subjectRu": "Они",
+      "thirdPersonSubject": false,
+      "presentRu": "путешествуют",
+      "pastRu": "путешествовали",
+      "futureRu": "будут путешествовать"
+    },
+    {
+      "base": "buy",
+      "thirdPerson": "buys",
+      "past": "bought",
+      "meaning": "покупать",
+      "subject": "My friend",
+      "subjectRu": "Мой друг",
+      "thirdPersonSubject": true,
+      "presentRu": "покупает",
+      "pastRu": "покупал",
+      "futureRu": "будет покупать"
+    },
+    {
+      "base": "meet",
+      "thirdPerson": "meets",
+      "past": "met",
+      "meaning": "встречать",
+      "subject": "The team",
+      "subjectRu": "Команда",
+      "thirdPersonSubject": true,
+      "presentRu": "встречает",
+      "pastRu": "встречала",
+      "futureRu": "будет встречать"
+    },
+    {
+      "base": "leave",
+      "thirdPerson": "leaves",
+      "past": "left",
+      "meaning": "уезжать",
+      "subject": "The train",
+      "subjectRu": "Поезд",
+      "thirdPersonSubject": true,
+      "presentRu": "уезжает",
+      "pastRu": "уехал",
+      "futureRu": "уедет"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "regular",
+      "name": "Правильные глаголы: -ed",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Прошлое с -ed",
+          "paragraphs": [
+            "У правильных глаголов в утверждении появляется -ed: visit → visited, finish → finished.",
+            "Форма одинаковая для всех лиц: I visited, she visited."
+          ],
+          "table": {
+            "headers": [
+              "Начальная форма",
+              "Прошлое",
+              "Пример"
+            ],
+            "rows": [
+              [
+                "visit",
+                "visited",
+                "I visited my aunt."
+              ],
+              [
+                "finish",
+                "finished",
+                "She finished the book."
+              ],
+              [
+                "start",
+                "started",
+                "We started early."
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "theory",
+          "title": "Как писать -ed",
+          "paragraphs": [
+            "После -e добавляем только -d: close → closed.",
+            "После согласной + y меняем y на -ied: study → studied.",
+            "В коротком слоге согласная может удвоиться: plan → planned."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я навестил тётю вчера.",
+          "answer": [
+            "I",
+            "visited",
+            "my",
+            "aunt",
+            "yesterday."
+          ],
+          "bank": [
+            "visited",
+            "my",
+            "aunt",
+            "yesterday.",
+            "visit",
+            "visiting",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она закончила книгу.",
+          "answer": [
+            "She",
+            "finished",
+            "the",
+            "book."
+          ],
+          "bank": [
+            "finished",
+            "the",
+            "book.",
+            "finish",
+            "finishes",
+            "She"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мы начали рано.",
+          "answer": [
+            "We",
+            "started",
+            "early."
+          ],
+          "bank": [
+            "started",
+            "early.",
+            "start",
+            "starts",
+            "We"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "irregular",
+      "name": "Неправильные глаголы",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Формы, которые нужно запомнить",
+          "paragraphs": [
+            "У некоторых глаголов прошедшее время образуется не по правилу."
+          ],
+          "table": {
+            "headers": [
+              "Обычно",
+              "В прошлом",
+              "Перевод"
+            ],
+            "rows": [
+              [
+                "buy",
+                "bought",
+                "покупать"
+              ],
+              [
+                "meet",
+                "met",
+                "встречать"
+              ],
+              [
+                "leave",
+                "left",
+                "уезжать"
+              ],
+              [
+                "travel",
+                "traveled",
+                "путешествовать"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "theory",
+          "title": "Примеры",
+          "paragraphs": [],
+          "examples": [
+            "We met friends — Мы встретили друзей.",
+            "The train left early — Поезд уехал рано.",
+            "She bought bread — Она купила хлеб."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мы встретили друзей.",
+          "answer": [
+            "We",
+            "met",
+            "friends."
+          ],
+          "bank": [
+            "met",
+            "friends.",
+            "meet",
+            "meets",
+            "We"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Поезд уехал рано.",
+          "answer": [
+            "The",
+            "train",
+            "left",
+            "early."
+          ],
+          "bank": [
+            "train",
+            "left",
+            "early.",
+            "leave",
+            "leaves",
+            "The"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мой друг купил хлеб.",
+          "answer": [
+            "My",
+            "friend",
+            "bought",
+            "bread."
+          ],
+          "bank": [
+            "friend",
+            "bought",
+            "bread.",
+            "buy",
+            "buys",
+            "My"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negative",
+      "name": "Отрицание с didn’t",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Отрицание в прошлом",
+          "paragraphs": [
+            "Didn’t ставим перед глаголом в словарной форме.",
+            "Время уже понятно по didn’t, поэтому глагол не меняем: didn’t call, а не didn’t called."
+          ],
+          "examples": [
+            "I didn’t call her — Я не звонил ей.",
+            "They didn’t wait long — Они не ждали долго."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я не звонил ей вчера.",
+          "answer": [
+            "I",
+            "didn’t",
+            "call",
+            "her",
+            "yesterday."
+          ],
+          "bank": [
+            "didn’t",
+            "call",
+            "her",
+            "yesterday.",
+            "called",
+            "don’t",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Они не ждали долго.",
+          "answer": [
+            "They",
+            "didn’t",
+            "wait",
+            "long."
+          ],
+          "bank": [
+            "didn’t",
+            "wait",
+            "long.",
+            "waited",
+            "don’t",
+            "They"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "name": "Вопрос с did",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Спрашиваем о прошлом",
+          "paragraphs": [
+            "Did ставим в начало, затем того, кто действует, затем глагол в словарной форме.",
+            "В коротком ответе используем did или didn’t: Yes, I did. / No, she didn’t."
+          ],
+          "table": {
+            "headers": [
+              "Вопрос",
+              "Короткий ответ"
+            ],
+            "rows": [
+              [
+                "Did you buy bread?",
+                "Yes, I did. / No, I didn’t."
+              ],
+              [
+                "Did she start?",
+                "Yes, she did. / No, she didn’t."
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Ты купил хлеб?",
+          "answer": [
+            "Did",
+            "you",
+            "buy",
+            "bread?"
+          ],
+          "bank": [
+            "you",
+            "buy",
+            "bread?",
+            "bought",
+            "Do",
+            "Did"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она начала урок вовремя?",
+          "answer": [
+            "Did",
+            "she",
+            "start",
+            "the",
+            "lesson",
+            "on",
+            "time?"
+          ],
+          "bank": [
+            "she",
+            "start",
+            "the",
+            "lesson",
+            "on",
+            "time?",
+            "started",
+            "Does",
+            "Did"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Проверяем все формы",
+      "matrixQuestions": true,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Три времени вместе",
+          "paragraphs": [
+            "В вопросах помощник стоит первым, затем идёт тот, кто действует, и словарная форма глагола."
+          ],
+          "table": {
+            "headers": [
+              "Вопрос",
+              "Утверждение",
+              "Отрицание"
+            ],
+            "rows": [
+              [
+                "Will you visit?",
+                "You will visit",
+                "You will not visit"
+              ],
+              [
+                "Do you visit?",
+                "You visit",
+                "You don’t visit"
+              ],
+              [
+                "Did you visit?",
+                "You visited",
+                "You didn’t visit"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

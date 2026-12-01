@@ -1,0 +1,387 @@
+{
+  "name": "Местоимения и принадлежность",
+  "verbs": [],
+  "tasks": [
+    {
+      "id": "subject",
+      "name": "Кто действует",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Личные местоимения",
+          "paragraphs": [
+            "В английском подлежащее почти всегда выражается местоимением: I — я, you — ты или вы, he — он, she — она, it — оно или это, we — мы, they — они.",
+            "Местоимение ставится перед глаголом и показывает, кто выполняет действие."
+          ],
+          "examples": [
+            "I read — Я читаю.",
+            "She works — Она работает.",
+            "They live here — Они живут здесь."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я читаю.",
+          "answer": [
+            "I",
+            "read."
+          ],
+          "bank": [
+            "read.",
+            "me",
+            "my",
+            "I"
+          ],
+          "hint": "I — я"
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Они работают.",
+          "answer": [
+            "They",
+            "work."
+          ],
+          "bank": [
+            "work.",
+            "them",
+            "their",
+            "They"
+          ],
+          "hint": "they — они"
+        }
+      ]
+    },
+    {
+      "id": "object",
+      "name": "Кого и кому",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Объектные формы",
+          "paragraphs": [
+            "После глагола или предлога местоимение меняет форму: me, you, him, her, it, us, them.",
+            "Одна форма может передавать несколько русских падежей: help me — помоги мне; see me — видеть меня."
+          ],
+          "table": {
+            "headers": [
+              "Кто",
+              "Кого / кому"
+            ],
+            "rows": [
+              [
+                "I",
+                "me"
+              ],
+              [
+                "he",
+                "him"
+              ],
+              [
+                "she",
+                "her"
+              ],
+              [
+                "we",
+                "us"
+              ],
+              [
+                "they",
+                "them"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она видит меня.",
+          "answer": [
+            "She",
+            "sees",
+            "me."
+          ],
+          "bank": [
+            "sees",
+            "me.",
+            "I",
+            "my",
+            "She"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мы помогаем им.",
+          "answer": [
+            "We",
+            "help",
+            "them."
+          ],
+          "bank": [
+            "help",
+            "them.",
+            "they",
+            "their",
+            "We"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "possessive",
+      "name": "Чей предмет",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Притяжательные формы",
+          "paragraphs": [
+            "Перед существительным ставим my, your, his, her, its, our, their: my book — моя книга.",
+            "Отдельная форма mine, yours, his, hers, ours, theirs заменяет существительное: the book is hers — книга её."
+          ],
+          "table": {
+            "headers": [
+              "Кто",
+              "Перед предметом",
+              "Без предмета"
+            ],
+            "rows": [
+              [
+                "I",
+                "my",
+                "mine"
+              ],
+              [
+                "you",
+                "your",
+                "yours"
+              ],
+              [
+                "he",
+                "his",
+                "his"
+              ],
+              [
+                "she",
+                "her",
+                "hers"
+              ],
+              [
+                "we",
+                "our",
+                "ours"
+              ],
+              [
+                "they",
+                "their",
+                "theirs"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Это моя книга.",
+          "answer": [
+            "This",
+            "is",
+            "my",
+            "book."
+          ],
+          "bank": [
+            "is",
+            "my",
+            "book.",
+            "mine",
+            "me",
+            "This"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Книга её.",
+          "answer": [
+            "The",
+            "book",
+            "is",
+            "hers."
+          ],
+          "bank": [
+            "book",
+            "is",
+            "hers.",
+            "her",
+            "she",
+            "The"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reflexive",
+      "name": "Возвратные местоимения",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Когда действие возвращается к действующему",
+          "paragraphs": [
+            "myself, yourself, himself, herself, itself, ourselves, themselves показывают, что действие направлено на самого действующего.",
+            "Выражение by myself значит «сам, без помощи»."
+          ],
+          "examples": [
+            "She did it herself — Она сделала это сама.",
+            "We learn by ourselves — Мы учимся сами."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она сделала это сама.",
+          "answer": [
+            "She",
+            "did",
+            "it",
+            "herself."
+          ],
+          "bank": [
+            "did",
+            "it",
+            "herself.",
+            "her",
+            "hers",
+            "She"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мы учимся сами.",
+          "answer": [
+            "We",
+            "learn",
+            "by",
+            "ourselves."
+          ],
+          "bank": [
+            "learn",
+            "by",
+            "ourselves.",
+            "our",
+            "us",
+            "We"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Практика местоимений",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Проверяем формы",
+          "paragraphs": [
+            "Выбери форму по месту в предложении: перед глаголом — кто, после глагола — кого, перед предметом — чей."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Он знает меня.",
+          "answer": [
+            "He",
+            "knows",
+            "me."
+          ],
+          "bank": [
+            "knows",
+            "me.",
+            "I",
+            "my",
+            "He"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Это их дом.",
+          "answer": [
+            "This",
+            "is",
+            "their",
+            "house."
+          ],
+          "bank": [
+            "is",
+            "their",
+            "house.",
+            "them",
+            "theirs",
+            "This"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я сделал это сам.",
+          "answer": [
+            "I",
+            "did",
+            "it",
+            "myself."
+          ],
+          "bank": [
+            "did",
+            "it",
+            "myself.",
+            "me",
+            "my",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она видит его.",
+          "answer": [
+            "She",
+            "sees",
+            "him."
+          ],
+          "bank": [
+            "sees",
+            "him.",
+            "he",
+            "his",
+            "She"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мы помогаем вам.",
+          "answer": [
+            "We",
+            "help",
+            "you."
+          ],
+          "bank": [
+            "help",
+            "you.",
+            "your",
+            "yours",
+            "We"
+          ]
+        }
+      ]
+    }
+  ]
+}

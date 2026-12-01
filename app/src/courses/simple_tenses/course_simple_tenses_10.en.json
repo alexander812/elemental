@@ -1,0 +1,370 @@
+{
+  "name": "Предлоги места и времени",
+  "verbs": [],
+  "tasks": [
+    {
+      "id": "place",
+      "name": "in, on, at: место",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Где находится предмет",
+          "paragraphs": [
+            "In — внутри, on — на поверхности, at — в точке или рядом с местом: in the bag, on the table, at the door."
+          ],
+          "examples": [
+            "The keys are in the bag — Ключи в сумке.",
+            "The book is on the table — Книга на столе."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Книга на столе.",
+          "answer": [
+            "The",
+            "book",
+            "is",
+            "on",
+            "the",
+            "table."
+          ],
+          "bank": [
+            "book",
+            "is",
+            "on",
+            "the",
+            "table.",
+            "in",
+            "at",
+            "The"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Ключи в сумке.",
+          "answer": [
+            "The",
+            "keys",
+            "are",
+            "in",
+            "the",
+            "bag."
+          ],
+          "bank": [
+            "keys",
+            "are",
+            "in",
+            "the",
+            "bag.",
+            "on",
+            "at",
+            "The"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "in, on, at: время",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Когда это происходит",
+          "paragraphs": [
+            "In — месяц, год, часть дня: in May, in 2026, in the morning. On — день и дата: on Monday, on 3 May. At — точное время: at seven o’clock."
+          ],
+          "examples": [
+            "I will meet you on Monday — Я встречу тебя в понедельник.",
+            "She comes at seven o’clock — Она приходит в семь часов."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я встречу тебя в понедельник.",
+          "answer": [
+            "I",
+            "will",
+            "meet",
+            "you",
+            "on",
+            "Monday."
+          ],
+          "bank": [
+            "will",
+            "meet",
+            "you",
+            "on",
+            "Monday.",
+            "in",
+            "at",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она приходит в семь часов.",
+          "answer": [
+            "She",
+            "comes",
+            "at",
+            "seven",
+            "o’clock."
+          ],
+          "bank": [
+            "comes",
+            "at",
+            "seven",
+            "o’clock.",
+            "on",
+            "in",
+            "She"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "movement",
+      "name": "Движение",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Куда и откуда",
+          "paragraphs": [
+            "To — к цели, into — внутрь, out of — изнутри, from — откуда-то."
+          ],
+          "examples": [
+            "He goes to school — Он идёт в школу.",
+            "She comes out of the house — Она выходит из дома."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Он идёт в школу.",
+          "answer": [
+            "He",
+            "goes",
+            "to",
+            "school."
+          ],
+          "bank": [
+            "goes",
+            "to",
+            "school.",
+            "into",
+            "from",
+            "He"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она выходит из дома.",
+          "answer": [
+            "She",
+            "comes",
+            "out",
+            "of",
+            "the",
+            "house."
+          ],
+          "bank": [
+            "comes",
+            "out",
+            "of",
+            "the",
+            "house.",
+            "into",
+            "to",
+            "She"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "name": "Полезные фразы",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Предлоги в готовых выражениях",
+          "paragraphs": [
+            "By bus — на автобусе, on foot — пешком, at home — дома, at work — на работе.",
+            "Эти сочетания лучше запоминать целиком."
+          ],
+          "examples": [
+            "I go to work by bus — Я езжу на работу на автобусе.",
+            "She is at home — Она дома."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я езжу на работу на автобусе.",
+          "answer": [
+            "I",
+            "go",
+            "to",
+            "work",
+            "by",
+            "bus."
+          ],
+          "bank": [
+            "go",
+            "to",
+            "work",
+            "by",
+            "bus.",
+            "on",
+            "at",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она дома.",
+          "answer": [
+            "She",
+            "is",
+            "at",
+            "home."
+          ],
+          "bank": [
+            "is",
+            "at",
+            "home.",
+            "in",
+            "on",
+            "She"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Практика предлогов",
+      "matrixQuestions": false,
+      "pages": [
+        {
+          "kind": "theory",
+          "title": "Проверяем предлоги",
+          "paragraphs": [
+            "Для места — in/on/at, для времени — in/on/at, для движения — to/into/from."
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Мы встретимся в пятницу.",
+          "answer": [
+            "We",
+            "will",
+            "meet",
+            "on",
+            "Friday."
+          ],
+          "bank": [
+            "will",
+            "meet",
+            "on",
+            "Friday.",
+            "in",
+            "at",
+            "We"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Он живёт в Лондоне.",
+          "answer": [
+            "He",
+            "lives",
+            "in",
+            "London."
+          ],
+          "bank": [
+            "lives",
+            "in",
+            "London.",
+            "on",
+            "at",
+            "He"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Сумка под столом.",
+          "answer": [
+            "The",
+            "bag",
+            "is",
+            "under",
+            "the",
+            "table."
+          ],
+          "bank": [
+            "bag",
+            "is",
+            "under",
+            "the",
+            "table.",
+            "on",
+            "in",
+            "The"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Я иду домой пешком.",
+          "answer": [
+            "I",
+            "walk",
+            "home",
+            "on",
+            "foot."
+          ],
+          "bank": [
+            "walk",
+            "home",
+            "on",
+            "foot.",
+            "by",
+            "at",
+            "I"
+          ]
+        },
+        {
+          "kind": "question",
+          "title": "Собери фразу",
+          "prompt": "Она приходит в обед.",
+          "answer": [
+            "She",
+            "comes",
+            "at",
+            "noon."
+          ],
+          "bank": [
+            "comes",
+            "at",
+            "noon.",
+            "on",
+            "in",
+            "She"
+          ]
+        }
+      ]
+    }
+  ]
+}

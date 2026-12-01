@@ -1,4 +1,4 @@
-import type { PoliglotPage } from '../../../courses/poliglot/lesson-one'
+import type { StructuredPage } from '../../../lib/structured'
 
 export type PhraseRun = { attempts: Record<number, number>; failed: number[] }
 export const emptyPhraseRun = (): PhraseRun => ({ attempts: {}, failed: [] })
@@ -14,7 +14,7 @@ export function recordPhraseAttempt(run: PhraseRun, page: number, correct: boole
   return { attempts, failed: attempts[page] === 3 ? [...run.failed, page] : run.failed }
 }
 
-export function phraseRunSummary(pages: PoliglotPage[], solved: number[], failed: number[]) {
+export function phraseRunSummary(pages: StructuredPage[], solved: number[], failed: number[]) {
   const questions = pages.flatMap((page, index) => (page.kind === 'question' ? [index] : []))
   const correct = questions.filter(
     (index) => solved.includes(index) && !failed.includes(index)
