@@ -16,7 +16,11 @@ import { CardsRestoreView } from '../features/cards/ui/CardsRestoreView'
 import { CardsView } from '../features/cards/ui/CardsView'
 import { KnowledgeView } from '../features/knowledge/ui/KnowledgeView'
 import { OnboardingView } from '../features/onboarding/ui/OnboardingView'
-import { $onboardingOpened, $taskOnboardingOpened } from '../features/onboarding/store'
+import {
+  $onboardingOpened,
+  $poliglotOnboardingOpened,
+  $taskOnboardingOpened,
+} from '../features/onboarding/store'
 import { BurnNotice } from '../features/progression/ui/BurnNotice'
 import { LevelUpNotice } from '../features/progression/ui/LevelUpNotice'
 import { ProgressView } from '../features/progression/ui/ProgressView'
@@ -220,6 +224,19 @@ function ReadyCourseScreen({ screen }: { screen: Screen }) {
   return renderScreen(screen)
 }
 
+function getTaskSetId(screen: Screen): string | undefined {
+  if (
+    screen.name === 'set-intro' ||
+    screen.name === 'cards' ||
+    screen.name === 'phrase-task' ||
+    screen.name === 'vocabulary-cards'
+  ) {
+    return screen.setId
+  }
+
+  return undefined
+}
+
 function isSettingsScreen(name: Screen['name']): boolean {
   return (
     name === 'settings' ||
@@ -295,6 +312,10 @@ export function AppLayout() {
   const appReady = useUnit($appReady)
   const onboardingOpened = useUnit($onboardingOpened)
   const taskOnboardingOpened = useUnit($taskOnboardingOpened)
+  const poliglotOnboardingOpened = useUnit($poliglotOnboardingOpened)
+  const courses = useUnit($courses)
+  const lessons = useUnit($lessons)
+  const sets = useUnit($sets)
   const activeBurn = useUnit($activeBurn)
   const levelUp = useUnit($levelUp)
   const progressionEnabled = useUnit($progressionEnabled)
@@ -304,6 +325,24 @@ export function AppLayout() {
   const entering = transition.kind === 'push'
   const leavingScreen = transition.kind === 'pop' ? transition.screen : null
   const isTaskScreen = screen.name === 'set-intro' || screen.name === 'cards'
+  const taskSetId = getTaskSetId(screen)
+  const taskSet = taskSetId ? sets.find((item) => item.id === taskSetId) : undefined
+  const taskLesson = taskSet
+    ? lessons.find((item) => item.id === taskSet.lessonId)
+    : undefined
+  const taskCourse = taskLesson
+    ? courses.find((item) => item.id === taskLesson.courseId)
+    : undefined
+  const isPoliglotTaskScreen =
+    taskCourse?.source?.kind === 'poliglot' || taskCourse?.kind === 'poliglot'
+  const showPoliglotOnboarding =
+    appReady && !onboardingOpened && poliglotOnboardingOpened && isPoliglotTaskScreen
+  const showTaskOnboarding =
+    appReady &&
+    !onboardingOpened &&
+    taskOnboardingOpened &&
+    isTaskScreen &&
+    !isPoliglotTaskScreen
 
   useLayoutEffect(() => {
     mainRef.current?.scrollTo({ top: 0 })
@@ -353,9 +392,8 @@ export function AppLayout() {
           <LevelUpNotice />
         ) : null}
         {appReady && onboardingOpened ? <OnboardingView /> : null}
-        {appReady && !onboardingOpened && taskOnboardingOpened && isTaskScreen ? (
-          <OnboardingView variant="task" />
-        ) : null}
+        {showTaskOnboarding ? <OnboardingView variant="task" /> : null}
+        {showPoliglotOnboarding ? <OnboardingView variant="poliglot" /> : null}
       </BottomSheetProvider>
     </div>
   )

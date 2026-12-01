@@ -10,14 +10,19 @@ import {
   GENERAL_VIDEO_ID,
   getKnowledgeVideoVariant,
   KNOWLEDGE_VIDEOS,
+  POLIGLOT_VIDEO_ID,
   TASK_VIDEO_ID,
 } from '../../knowledge/videos'
 import { goToRoot } from '../../navigation/store'
-import { onboardingCompleted, taskOnboardingCompleted } from '../store'
+import {
+  onboardingCompleted,
+  poliglotOnboardingCompleted,
+  taskOnboardingCompleted,
+} from '../store'
 
 import classes from './OnboardingView.module.pcss'
 
-export type OnboardingVariant = 'general' | 'task'
+export type OnboardingVariant = 'general' | 'task' | 'poliglot'
 
 type OnboardingContent = {
   title: MessageDescriptor
@@ -44,6 +49,15 @@ const CONTENT: Record<OnboardingVariant, OnboardingContent> = {
     },
     videoId: TASK_VIDEO_ID,
   },
+  poliglot: {
+    title: { id: 'onboarding_poliglot_title', defaultMessage: 'How a Polyglot lesson works' },
+    description: {
+      id: 'onboarding_poliglot_description',
+      defaultMessage:
+        'Start with the theory of present, past and future phrases. Then learn the words with flashcards and take the test: build sentences from the words.',
+    },
+    videoId: POLIGLOT_VIDEO_ID,
+  },
 }
 
 const TYPE_DELAY_MS = 40
@@ -51,6 +65,8 @@ const TYPE_DELAY_MS = 40
 const completeOnboarding = (variant: OnboardingVariant) => {
   if (variant === 'task') {
     taskOnboardingCompleted()
+  } else if (variant === 'poliglot') {
+    poliglotOnboardingCompleted()
   } else {
     onboardingCompleted()
   }

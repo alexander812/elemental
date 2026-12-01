@@ -10,6 +10,7 @@ export interface Card {
   deleted: boolean
   voiceCheck: boolean | null
   writeCheck: boolean | null
+  imageUrl?: string
 }
 
 export interface CardSet {

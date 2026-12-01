@@ -32,6 +32,7 @@ const video = (id: string, title: MessageDescriptor): KnowledgeVideo => ({
 
 export const GENERAL_VIDEO_ID = 'overview'
 export const TASK_VIDEO_ID = 'task'
+export const POLIGLOT_VIDEO_ID = 'poliglot'
 
 export const getKnowledgeVideoVariant = (
   videoItem: KnowledgeVideo,
@@ -49,5 +50,9 @@ export const KNOWLEDGE_VIDEOS: KnowledgeVideo[] = [
     defaultMessage: 'Adding a ready-made course',
   }),
   video(TASK_VIDEO_ID, { id: 'knowledge_video_task', defaultMessage: 'Working with sets' }),
+  video(POLIGLOT_VIDEO_ID, {
+    id: 'knowledge_video_poliglot',
+    defaultMessage: 'Polyglot: learning phrases',
+  }),
   video('settings', { id: 'knowledge_video_settings', defaultMessage: 'Settings and data' }),
 ]

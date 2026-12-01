@@ -74,6 +74,7 @@ export type FlashCardProps = {
   flipped: boolean
   frontText: string
   hideEdit?: boolean
+  imageUrl?: string
   interactive: boolean
   language: LanguageCode
   leaving: Leaving | null
@@ -107,6 +108,7 @@ export function FlashCard({
   flipped,
   frontText,
   hideEdit = false,
+  imageUrl,
   interactive,
   language,
   leaving,
@@ -131,6 +133,12 @@ export function FlashCard({
 }: FlashCardProps) {
   const isTop = depth === 0
   const intl = useIntl()
+
+  const resolvedImageUrl = imageUrl
+    ? imageUrl.startsWith('http') || imageUrl.startsWith('data:')
+      ? imageUrl
+      : `${import.meta.env.BASE_URL}${imageUrl.replace(/^\//, '')}`
+    : undefined
 
   const [writeOpen, setWriteOpen] = useState(false)
   const [writeDismissed, setWriteDismissed] = useState(false)
@@ -304,14 +312,6 @@ export function FlashCard({
     setWriteValue('')
   }
 
-  const statusMessage = checkStatus ? (
-    <div className={classes.message}>
-      <Text align="center" color="contrast-primary" variant="S / Medium">
-        {checkStatus.message}
-      </Text>
-    </div>
-  ) : null
-
   const listeningHint = listening ? (
     <Text align="center" color="inherit" variant="S / Medium">
       {asrProgress !== null ? (
@@ -332,9 +332,19 @@ export function FlashCard({
     </Text>
   ) : null
 
+  const statusMessage = checkStatus ? (
+    <div className={classes.message}>
+      <Text align="center" color="contrast-primary" variant="S / Medium">
+        {checkStatus.message}
+      </Text>
+    </div>
+  ) : (
+    listeningHint
+  )
+
   const cardCounter = counter ? (
     <div className={classes.counter}>
-      <Text align="center" color="contrast-secondary" variant="M / Medium">
+      <Text align="center" color="inherit" variant="M / Medium">
         {counter.current} / {counter.total}
       </Text>
     </div>
@@ -439,7 +449,6 @@ export function FlashCard({
           ) : null}
         </div>
       )}
-      <div className={classes.hintSlot}>{listeningHint}</div>
     </Stack>
   )
 
@@ -464,7 +473,16 @@ export function FlashCard({
               transform: 'rotateY(0deg)',
             }}
           >
-            <Stack spacing="l" horizontalAlign="center" verticalAlign="center">
+            <Stack
+              spacing={resolvedImageUrl ? 's' : 'l'}
+              horizontalAlign="center"
+              verticalAlign="center"
+            >
+              {resolvedImageUrl && (
+                <div className={classes.imageWrapper}>
+                  <img alt="" className={classes.cardImage} src={resolvedImageUrl} />
+                </div>
+              )}
               <Text align="center" variant="XL / Medium">
                 {frontText}
               </Text>
@@ -483,6 +501,11 @@ export function FlashCard({
             }}
           >
             <Stack spacing="s" horizontalAlign="center" verticalAlign="center">
+              {resolvedImageUrl && (
+                <div className={classes.imageWrapper}>
+                  <img alt="" className={classes.cardImage} src={resolvedImageUrl} />
+                </div>
+              )}
               <Text align="center" color="contrast-secondary" variant="XS / Medium">
                 {frontText}
               </Text>

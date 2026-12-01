@@ -19,6 +19,18 @@
             "кошка",
             "подоконник",
             "завтрак"
+          ],
+          "images": [
+            "images/cards/course_01/task_01/good_morning.jpg",
+            "images/cards/course_01/task_01/wake_up.jpg",
+            "images/cards/course_01/task_01/kitchen.jpg",
+            "images/cards/course_01/task_01/coffee.jpg",
+            "images/cards/course_01/task_01/tea.jpg",
+            "images/cards/course_01/task_01/smile.jpg",
+            "images/cards/course_01/task_01/dog.jpg",
+            "images/cards/course_01/task_01/cat.jpg",
+            "images/cards/course_01/task_01/windowsill.jpg",
+            "images/cards/course_01/task_01/breakfast.jpg"
           ]
         },
         {

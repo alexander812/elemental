@@ -1,6 +1,6 @@
 const PREFIX = 'app.'
 
-export const DATA_VERSION = 12
+export const DATA_VERSION = 13
 
 type Envelope<T> = {
   data: T

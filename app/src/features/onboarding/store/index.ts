@@ -15,6 +15,7 @@ type TaskOnboardingState = {
 
 const ONBOARDING_KEY = 'onboarding'
 const TASK_ONBOARDING_KEY = 'task-onboarding'
+const POLIGLOT_ONBOARDING_KEY = 'poliglot-onboarding'
 
 const DEFAULT_STATE: OnboardingState = {
   completed: false,
@@ -50,8 +51,19 @@ const writeTaskState = (state: TaskOnboardingState): TaskOnboardingState => {
   return state
 }
 
+const readPoliglotState = (): TaskOnboardingState => ({
+  completed: load<Partial<TaskOnboardingState>>(POLIGLOT_ONBOARDING_KEY, {}).completed === true,
+})
+
+const writePoliglotState = (state: TaskOnboardingState): TaskOnboardingState => {
+  save(POLIGLOT_ONBOARDING_KEY, state)
+
+  return state
+}
+
 export const onboardingCompleted = createEvent()
 export const taskOnboardingCompleted = createEvent()
+export const poliglotOnboardingCompleted = createEvent()
 export const hintShown = createEvent<OnboardingHint>()
 
 export const $onboarding = createStore<OnboardingState>(readState())
@@ -71,3 +83,10 @@ export const $taskOnboarding = createStore<TaskOnboardingState>(readTaskState())
 )
 
 export const $taskOnboardingOpened = $taskOnboarding.map((state) => !state.completed)
+
+export const $poliglotOnboarding = createStore<TaskOnboardingState>(readPoliglotState()).on(
+  poliglotOnboardingCompleted,
+  (state) => (state.completed ? state : writePoliglotState({ completed: true }))
+)
+
+export const $poliglotOnboardingOpened = $poliglotOnboarding.map((state) => !state.completed)

@@ -16,7 +16,7 @@ import {
 } from './ready-content'
 import type { ReadyCourseState } from './ready-content'
 
-export const BACKUP_VERSION = 11
+export const BACKUP_VERSION = 12
 
 export type BackupData = {
   version: number

@@ -1,6 +1,5 @@
 import { combine, createEffect, createEvent, createStore, sample } from 'effector'
 
-import { track } from '../../../lib/analytics'
 import type { Progression } from '../../../lib/types'
 import * as progressionApi from '../../../transport/progression'
 import { loadCoursesFx } from '../../course-search/store'
@@ -109,16 +108,6 @@ const $levelWatch = createStore<LevelWatch>({ last: 0, notice: null, from: null 
   )
 
 export const $levelUp = $levelWatch.map((state) => state.notice)
-
-$levelUp.watch((level) => {
-  if (level === null) return
-
-  track('level_up', {
-    level,
-    previous_level: $levelWatch.getState().from,
-    xp_total: $xpTotal.getState(),
-  })
-})
 
 sample({ clock: $progression, target: saveProgressionFx })
 

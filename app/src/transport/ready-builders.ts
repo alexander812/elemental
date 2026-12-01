@@ -61,6 +61,7 @@ export async function buildReadyContent(course: Course): Promise<{
         const original = userTask!.words[cardIndex].trim()
         const translation = task.words[cardIndex].trim()
         if (!original || !translation) continue
+        const imageUrl = task.images?.[cardIndex] ?? userTask?.images?.[cardIndex]
         cards.push({
           id: `${setId}:card:${cardIndex}`,
           texts: { [course.userLang]: original, [course.lang]: translation },
@@ -68,6 +69,7 @@ export async function buildReadyContent(course: Course): Promise<{
           deleted: false,
           voiceCheck: null,
           writeCheck: null,
+          ...(imageUrl ? { imageUrl } : {}),
         })
       }
       const texts: CardSet['texts'] = {}

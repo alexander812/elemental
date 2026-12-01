@@ -3,7 +3,6 @@ import { useEffect, useRef, useState } from 'react'
 import { useUnit } from 'effector-react'
 import { useIntl } from 'react-intl'
 
-import { track } from '../../../../../../lib/analytics'
 import { getCardTextStrict } from '../../../../../../lib/cards'
 import { isAnswerCorrect } from '../../../../../../lib/checks'
 import type { LanguageCode } from '../../../../../../lib/languages'
@@ -23,7 +22,6 @@ import {
   $voiceCheckEnabled,
   $writeCheckEnabled,
 } from '../../../../../theme/store'
-import type { TaskAnalyticsProperties } from '../../../../analytics'
 import { cancelRecognizeFx, isRecognizeCancelled, recognizeFx, speakFx } from '../../../../store'
 import {
   MIC_FLASH_MS,
@@ -40,7 +38,6 @@ type UseLearnChecksOptions = {
   courseLang: LanguageCode
   scheduleAutoLearn: (cardId: string) => void
   setId: string
-  task: TaskAnalyticsProperties | null
   topCard: CardModel | undefined
 }
 
@@ -48,7 +45,6 @@ export function useLearnChecks({
   courseLang,
   scheduleAutoLearn,
   setId,
-  task,
   topCard,
 }: UseLearnChecksOptions) {
   const recognizing = useUnit(recognizeFx.pending)
@@ -141,14 +137,6 @@ export function useLearnChecks({
 
       if (passed) {
         voiceFailuresRef.current.delete(topCard.id)
-
-        if (task) {
-          track('voice_check_succeeded', {
-            ...task,
-            card_id: topCard.id,
-            mode: 'learn',
-          })
-        }
 
         playSuccess()
         vibrateSuccess()

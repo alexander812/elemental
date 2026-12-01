@@ -82,7 +82,11 @@ function findChromium() {
   if (process.env.TUT_CHROMIUM) return process.env.TUT_CHROMIUM;
 
   const cacheDir = path.join(os.homedir(), 'Library/Caches/ms-playwright');
-  const binary = 'chrome-mac/Chromium.app/Contents/MacOS/Chromium';
+  const binaries = [
+    'chrome-mac/Chromium.app/Contents/MacOS/Chromium',
+    'chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing',
+    'chrome-mac/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing',
+  ];
 
   if (fs.existsSync(cacheDir)) {
     const candidates = fs
@@ -90,7 +94,7 @@ function findChromium() {
       .filter((entry) => entry.startsWith('chromium-'))
       .sort()
       .reverse()
-      .map((entry) => path.join(cacheDir, entry, binary))
+      .flatMap((entry) => binaries.map((binary) => path.join(cacheDir, entry, binary)))
       .filter((file) => fs.existsSync(file));
 
     if (candidates.length) return candidates[0];
@@ -685,6 +689,10 @@ async function runStep(page, step) {
     [
       'app.task-onboarding',
       envelope(scenario.seed['task-onboarding'] ?? { completed: true }),
+    ],
+    [
+      'app.poliglot-onboarding',
+      envelope(scenario.seed['poliglot-onboarding'] ?? { completed: true }),
     ],
   ]);
 

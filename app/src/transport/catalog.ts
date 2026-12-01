@@ -21,6 +21,7 @@ export type CatalogTask = {
   name: string
   text: string
   words: string[]
+  images?: string[]
 }
 
 export type CatalogLesson = {

@@ -1,6 +1,5 @@
 import { createEffect, createEvent, createStore, sample } from 'effector'
 
-import { track } from '../../../lib/analytics'
 import { DEFAULT_COURSE_LANG } from '../../../lib/languages'
 import type { LanguageCode } from '../../../lib/languages'
 import type { CourseLevel } from '../../../lib/types'
@@ -122,32 +121,4 @@ loadCoursesFx.doneData.watch((result) => {
 
   showToast({ id: 'course_search_loaded', defaultMessage: 'Courses loaded' })
   goToRoot()
-})
-
-loadCoursesFx.done.watch(({ params, result }) => {
-  if (result.status !== 'done') return
-
-  const addedCourses = result.ready.courses.filter((course) =>
-    result.addedCourseIds.includes(course.id)
-  )
-
-  const groups = [
-    addedCourses.filter((course) => course.kind !== 'poliglot'),
-    addedCourses.filter((course) => course.kind === 'poliglot'),
-  ]
-
-  for (const courses of groups) {
-    const first = courses[0]
-    if (!first) continue
-
-    track('course_downloaded', {
-      course_count: courses.length,
-      course_ids: courses.map((course) => course.id),
-      course_names: courses.map((course) => course.name),
-      level: first.level ?? null,
-      course_lang: first.lang,
-      user_lang: first.userLang,
-      replaced: first.kind !== 'poliglot' && params.replace,
-    })
-  }
 })

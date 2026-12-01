@@ -15,7 +15,6 @@ import {
   Text,
 } from '@elemental/ui-kit'
 
-import { track } from '../../../../../../lib/analytics'
 import { getCardText, getCardTextStrict } from '../../../../../../lib/cards'
 import { isAnswerCorrect } from '../../../../../../lib/checks'
 import {
@@ -43,7 +42,6 @@ import { vibrateError, vibrateSuccess } from '../../../../../../transport/haptic
 import { canRecognize } from '../../../../../../transport/recognition'
 import { setKeepAwake } from '../../../../../../transport/wakeLock'
 import { $languages } from '../../../../../languages/store'
-import { $lessons } from '../../../../../lessons/store'
 import { $stack, popTo, pushScreen } from '../../../../../navigation/store'
 import { testCompleted } from '../../../../../progression/store'
 import { ProgressChip } from '../../../../../progression/ui/ProgressChip'
@@ -56,7 +54,6 @@ import {
   $userLangByLesson,
 } from '../../../../../sets/store'
 import { $debugMode, $progressionEnabled, $voiceCheckEnabled } from '../../../../../theme/store'
-import { taskAnalyticsProperties } from '../../../../analytics'
 import { cancelRecognizeFx, isRecognizeCancelled, recognizeFx } from '../../../../store'
 import { FlashCard } from '../FlashCard'
 import type { CheckStatus, Leaving } from '../FlashCard'
@@ -92,7 +89,6 @@ export function TestMode({
   const permanentSets = useUnit($sets)
   const languages = useUnit($languages)
   const stack = useUnit($stack)
-  const lessons = useUnit($lessons)
   const courseLangByLesson = useUnit($courseLangByLesson)
   const userLangByLesson = useUnit($userLangByLesson)
   const voiceCheckEnabled = useUnit($voiceCheckEnabled)
@@ -146,10 +142,6 @@ export function TestMode({
   const set = useMemo(() => sets.find((item) => item.id === setId), [sets, setId])
   const courseLang = (set ? courseLangByLesson.get(set.lessonId) : undefined) ?? DEFAULT_COURSE_LANG
   const courseUserLang = (set ? userLangByLesson.get(set.lessonId) : undefined) ?? DEFAULT_USER_LANG
-  const taskProperties = useMemo(
-    () => (set ? taskAnalyticsProperties(set, lessons, courseLang, courseUserLang) : null),
-    [set, lessons, courseLang, courseUserLang]
-  )
   const byId = useMemo(() => {
     const map = new Map<string, CardModel>()
     set?.cards.forEach((card) => map.set(card.id, card))
@@ -337,14 +329,6 @@ export function TestMode({
       markTestAnswered()
 
       if (assessment.verdict === 'good') {
-        if (taskProperties) {
-          track('voice_check_succeeded', {
-            ...taskProperties,
-            card_id: cardId,
-            mode: 'test',
-          })
-        }
-
         flashMic(cardId, 'success')
         playSuccess()
         vibrateSuccess()
@@ -461,19 +445,6 @@ export function TestMode({
       () => setSetExamPassedFx({ setId, examPassed: passed }),
     ]
 
-    if (taskProperties) {
-      const correct = results.filter(Boolean).length
-
-      track('test_finished', {
-        ...taskProperties,
-        correct,
-        errors: results.length - correct,
-        total: testQueue.length,
-        passed,
-        errorless: !testMistakeRef.current,
-      })
-    }
-
     if (passed) testCompleted({ setId, errorless: !testMistakeRef.current })
 
     testQueue.forEach((cardId, index) => {
@@ -502,7 +473,7 @@ export function TestMode({
     } else {
       saves.forEach((save) => void save())
     }
-  }, [byId, onPassed, setId, taskProperties, testFinished, testQueue])
+  }, [byId, onPassed, setId, testFinished, testQueue])
 
   useEffect(() => {
     if (!voiceCheckEnabled && testAutoRef.current) stopTestAuto()
@@ -725,6 +696,7 @@ export function TestMode({
                     drag={null}
                     flipped={false}
                     frontText={getCardText(card, courseUserLang).text}
+                    imageUrl={card.imageUrl}
                     interactive={index === 0}
                     language={courseLang}
                     leaving={leaving?.id === id ? leaving : null}
